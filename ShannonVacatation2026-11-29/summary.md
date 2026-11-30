@@ -1,9 +1,22 @@
 # Shannon Vacation Summary
 
+## Uncertainties
+- Dad's overnight/stay plan has not been confirmed.
+- Dylan's exact pickup time for Lyla's December 5 DS practice is still to be confirmed the day before.
+- The exact time and location for the December 5 DS practice may need confirmation.
+- Visiting Shannon's mom and seeing *Meet the Fockers* remain optional plans.
+- It is not yet confirmed whether Dad will stay after the Thursday/Saturday plans or leave as previously suggested.
+
 ## Tuesday, December 1
-- Drop off the battery charger to Danielle on the way to hockey.
 - Lyla has a hockey team meeting at lunch.
-- Lyla is babysitting next door for half an hour at **6:40 p.m.**
+- Scott is babysitting for half an hour at **6:45 a.m.**
+- Scott plays hockey at **9:45 p.m.** at CAA.
+
+## Monday
+- Lyla has hockey on Monday night.
+
+## Wednesday, December 2
+- Scott plays Badgers hockey at **7:15 p.m.**
 
 ## Thursday, December 3
 - Make sure all bedding is ready for Dad unless it has already been changed.
@@ -20,7 +33,7 @@
 - Take Molly out on a leash right before bed Friday night.
 
 ## Saturday, December 5
-- Lyla has DS practice.
+- Lyla has DS practice at **4:15 p.m.**
 - Dylan is driving Lyla to and from practice; confirm the plan the day before.
 - Remind Lyla to have all hockey equipment ready.
 - Lyla can make eggs for breakfast.
@@ -67,7 +80,3 @@
 - Make a list for next week.
 - Make pasta for lunches.
 
-## Unclear or Unconfirmed
-- The Sunday "no-ho-leaves" note is unclear and needs clarification.
-- The exact time and location of Lyla's DS practice on Saturday are not included.
-- A final decision on whether Dad will stay in the house or return home after any event has not been stated.
