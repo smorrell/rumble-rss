@@ -4,7 +4,7 @@ This is the definitive schedule and task list for the time Shannon is away, Mond
 
 ## Uncertainties
 - **Time TBD** — Rod may leave Saturday after breakfast, but is responsible for Molly until Saturday afternoon; confirm who will cover Molly if Rod leaves early.
-- **Before Rod's stay** — Lyla's phone is out for repairs, but she can use apps over Wi-Fi. Rod's number is **647-212-6940**. Identify an app both can use, save or write down his number, and test the contact method; agree on a backup.
+- **Before Rod's stay (TBD)** — Lyla's phone is out for repairs, but she can use apps over Wi-Fi. Rod's number is **647-212-6940**. Identify an app both can use, save or write down his number, and test the contact method; agree on a backup.
 - **Time TBD** — Confirm with Dylan the day before when he will pick Lyla up for DS practice.
 - **Time TBD** — Confirm the end time for Lyla's December 5 DS practice.
 - **Time TBD** — Confirm the orthodontist appointment location and how it fits with the Thursday tournament.
