@@ -1,21 +1,16 @@
 # Shannon Vacation Summary
 
-This is the definitive schedule and task list for the remaining time Shannon is away, Thursday, December 3 through Saturday, December 5, 2026. **Approx.** indicates an estimated planning time, not a confirmed appointment. Each day's items are in time order.
+This is the definitive schedule and task list for the remaining time Shannon is away, from Thursday afternoon, December 3 through Saturday, December 5, 2026. Past items have been removed. **Approx.** indicates an estimated planning time, not a confirmed appointment. Each day's remaining items are in time order.
 
 ## Uncertainties
 - **Time TBD** — Rod may leave Saturday after breakfast, but is responsible for Molly until Saturday afternoon; confirm who will cover Molly if Rod leaves early.
 - **Before Rod's stay (TBD)** — Lyla's phone is out for repairs, but she can use apps over Wi-Fi. Rod's number is **647-212-6940**. Identify an app both can use, save or write down his number, and test the contact method; agree on a backup.
 - **Time TBD** — Confirm with Dylan the day before when he will pick Lyla up for DS practice.
 - **Time TBD** — Confirm the end time for Lyla's December 5 DS practice.
-- **Time TBD** — Confirm the orthodontist appointment location and how it fits with the Thursday tournament.
 - **Time TBD** — Confirm when Shannon's flight arrives in Toronto and when she will get home.
 - **Time TBD** — Visiting Shannon's mom and seeing *Meet the Fockers* are optional; no time has been set.
 
 ## Thursday, December 3
-- **7:45 a.m.** — Depart for the tournament with Lyla and the other kids; stay.
-- **9:00 a.m.** — Lyla's first game.
-- **11:00 a.m.** — Lyla's second game.
-- **2:50 p.m.** — Lyla has an orthodontist appointment.
 - **6:00 p.m.** — Dinner with Rod and Lyla.
 - **From Thursday night (approx. 8:00 p.m.) through Saturday afternoon** — Rod handles all of Molly's care.
 - **Approx. 8:00 p.m.** — Rod walks Molly.

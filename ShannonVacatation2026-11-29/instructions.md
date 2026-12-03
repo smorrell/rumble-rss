@@ -112,3 +112,6 @@ This file records the user's exact requests and clarifications, followed by the 
 
 35. **Request:** “remove any dates that are in the past”
     **What I did:** Removed the Monday, Tuesday, and Wednesday schedule sections from `summary.md`, `Rod.md`, and `citations.md`, and updated the summary period to the remaining dates, Thursday through Saturday.
+
+36. **Request:** “remove any dates that are in the past”
+    **What I did:** Removed Thursday's completed morning tournament departure, games, and 2:50 p.m. orthodontist appointment from `summary.md` and `citations.md`; retained the remaining Thursday-evening and later plans.

@@ -22,9 +22,6 @@ This file follows `summary.md` section by section. Source quotations are reprodu
 - **Time TBD** — Confirm the end time for Lyla's December 5 DS practice.
   - **Source wording:** “December 5 Lyla has a DS practice and Dylan is driving her both ways.” — `List for whileI am in Florida.txt`.
   - The practice time was later supplied as 4:15 p.m.; no end time was supplied.
-- **Time TBD** — Confirm the orthodontist appointment location and how it fits with the Thursday tournament.
-  - **Source wording:** “on thursday lyla has an ortho appointment at 2:50” — user message.
-  - **Clarification:** “pm” — user response. The user did not provide the appointment location or tournament arrangements.
 - **Time TBD** — Confirm when Shannon's flight arrives in Toronto and when she will get home.
   - **Source wording:** “shannons return flight is with porter airlines leaving orlando at 4:30 to toronto” — user message.
   - The user confirmed the flight is Saturday, December 5, at 4:30 p.m.; no arrival time was supplied.
@@ -34,16 +31,6 @@ This file follows `summary.md` section by section. Source quotations are reprodu
 
 ## Thursday, December 3
 
-- **7:45 a.m.** — Depart for the tournament with Lyla and the other kids; stay.
-  - **Source wording:** “Dec 3 Lyla has an all day tournament and you are driving her and some of the other kids and staying” — `List for whileI am in Florida.txt`.
-  - **Source wording:** “Thursdays drive departure time is 7:45” and clarification “am” — user messages.
-- **9:00 a.m.** — Lyla's first game.
-  - **Source wording:** “Lyla has two games 9 am and 11 am on thursday” — user message.
-- **11:00 a.m.** — Lyla's second game.
-  - **Source wording:** “Lyla has two games 9 am and 11 am on thursday” — user message.
-- **2:50 p.m.** — Lyla has an orthodontist appointment.
-  - **Source wording:** “on thursday lyla has an ortho appointment at 2:50” — user message.
-  - **Clarification:** “pm” — user response.
 - **6:00 p.m.** — Dinner with Rod and Lyla.
   - **Source wording:** “If he can be here to have dinner and hang out with Lyla on Thursday that would be great.” — `List for whileI am in Florida.txt`.
   - **Source wording:** “Dinner each night is 6:00 pm” — user clarification. The source describes dinner with Lyla as desired if possible.
