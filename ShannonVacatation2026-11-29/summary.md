@@ -1,6 +1,6 @@
 # Shannon Vacation Summary
 
-This is the definitive schedule and task list for the time Shannon is away, Monday, November 30 through Saturday, December 5, 2026. **Approx.** indicates an estimated planning time, not a confirmed appointment. Each day's items are in time order.
+This is the definitive schedule and task list for the remaining time Shannon is away, Thursday, December 3 through Saturday, December 5, 2026. **Approx.** indicates an estimated planning time, not a confirmed appointment. Each day's items are in time order.
 
 ## Uncertainties
 - **Time TBD** — Rod may leave Saturday after breakfast, but is responsible for Molly until Saturday afternoon; confirm who will cover Molly if Rod leaves early.
@@ -10,24 +10,6 @@ This is the definitive schedule and task list for the time Shannon is away, Mond
 - **Time TBD** — Confirm the orthodontist appointment location and how it fits with the Thursday tournament.
 - **Time TBD** — Confirm when Shannon's flight arrives in Toronto and when she will get home.
 - **Time TBD** — Visiting Shannon's mom and seeing *Meet the Fockers* are optional; no time has been set.
-
-## Monday, November 30
-- **6:00 p.m.** — Dinner.
-- **8:00 p.m. (approx.)** — Leave to drop off the battery charger to Danielle.
-- **8:15 p.m. (approx.)** — Drop off the battery charger.
-- **9:15 p.m.** — Lyla has hockey.
-
-## Tuesday, December 1
-- **6:45 a.m.** — Scott babysits next door for half an hour.
-- **Lunch (approx. 12:00 p.m.)** — Lyla has a hockey team meeting that she cannot miss.
-- **6:00 p.m.** — Dinner.
-- **9:45 p.m.** — Scott plays hockey at CAA.
-
-## Wednesday, December 2
-- **Approx. 5:00 p.m. (suggested, before hockey)** — Scott makes sure all the bedding is ready for Rod. The time is an estimate.
-- **Approx. 5:30 p.m. (suggested)** — Choose and test a Wi-Fi app Lyla and Rod can both use for emergencies. Save or write down Rod's number (**647-212-6940**) and agree on a backup; Lyla's phone is out for repairs.
-- **6:00 p.m.** — Dinner.
-- **7:15 p.m.** — Scott plays Badgers hockey.
 
 ## Thursday, December 3
 - **7:45 a.m.** — Depart for the tournament with Lyla and the other kids; stay.

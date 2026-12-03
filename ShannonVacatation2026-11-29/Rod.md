@@ -2,10 +2,6 @@
 
 This is a Rod-specific reference. **Approx.** marks an estimated time; confirmed times are stated directly.
 
-## Wednesday, December 2
-- **Approx. 5:00 p.m.** — Scott will make sure all the bedding is ready for Rod. The time is an estimate.
-- **Approx. 5:30 p.m. (suggested)** — Choose and test a Wi-Fi app Lyla and Rod can both use for emergencies. Save or write down Rod's number (**647-212-6940**) and agree on a backup; Lyla's phone is out for repairs.
-
 ## Thursday, December 3
 - **6:00 p.m.** — Dinner with Rod and Lyla.
 - **Overnight** — Rod stays over.

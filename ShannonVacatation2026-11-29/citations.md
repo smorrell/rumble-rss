@@ -8,14 +8,14 @@ This file follows `summary.md` section by section. Source quotations are reprodu
   - **Source wording:** “He can leave any time Saturday after breakfast as I will be home later Saturday afternoon” — `List for whileI am in Florida.txt`.
   - **Source wording:** “Starting thursday night until saturday afternoon Rod should do the molly stuff” — user clarification.
   - The gap in coverage if Rod leaves early is an unresolved conflict between those instructions.
-- **Before Rod's stay** — Decide and test how Lyla can contact Rod in an emergency, with a backup method.
+- **Before Rod's stay (time TBD)** — Decide and test how Lyla can contact Rod in an emergency, with a backup method.
   - **Source wording:** “we need to figure out a way for lyla to contact rod in case of emergency” — user message.
   - **Clarification:** “lylas phone is out for repairs” — user response.
   - **Clarification:** “she has a phone and can communicate via apps over wifi need to figure out which app” — user response.
   - **Clarification:** Rod's number “Can be saved or written down” — user response.
   - **Clarification:** “rods number is 647-212-6940” — user message.
   - No shared app was selected, so selecting and testing one remains unresolved.
-  - The suggested Wednesday 5:30 p.m. time in the schedule is an estimate for setup, not a time specified by the user.
+  - No setup time was specified.
 - **Time TBD** — Confirm with Dylan the day before when he will pick Lyla up for DS practice.
   - **Source wording:** “You might confirm the day before.” — `List for whileI am in Florida.txt`.
   - **Source wording:** “i will need to confirm when dylan will be picking up lyla the day before” — user clarification.
@@ -31,51 +31,6 @@ This file follows `summary.md` section by section. Source quotations are reprodu
 - **Time TBD** — Visiting Shannon's mom and seeing *Meet the Fockers* are optional; no time has been set.
   - **Source wording:** “If possible, please try to go see my mom” and “Maybe go to Meet the Fockers” — `List for whileI am in Florida.txt`.
   - No dates or times are given in the source.
-
-## Monday, November 30
-
-- **6:00 p.m.** — Dinner.
-  - **Source wording:** “Dinner each night is 6:00 pm” — user clarification.
-- **8:00 p.m. (approx.)** — Leave to drop off the battery charger to Danielle.
-  - **Source wording:** “lylas hockey on monday is 9:15 we will need at 8 to drop off the battery at about 8:15” — user message.
-  - The time was interpreted as evening based on the Monday-night hockey context and the user's confirmation that hockey is at 9:15 p.m.; 8:00 p.m. is retained as a planning departure time.
-- **8:15 p.m. (approx.)** — Drop off the battery charger.
-  - **Source wording:** “On your way to hockey: Drop off the battery charger to Danielle.” — consolidated text in `List for whileI am in Florida.txt`.
-  - **Source wording:** “at about 8:15” — user message. The time is approximate.
-- **9:15 p.m.** — Lyla has hockey.
-  - **Source wording:** “Lylas hockey on monday is 9:15” — user message.
-  - **Clarification:** “9:15 p.m.” — user response confirming the period.
-
-## Tuesday, December 1
-
-- **6:45 a.m.** — Scott babysits next door for half an hour.
-  - **Source wording:** “scott baby sitting on tuesday at 6:45 am” — user clarification.
-  - The original note instead says “Tuesday, December 1 at 6:40 Lyla is babysitting for half an hour next-door” — `List for whileI am in Florida.txt`; the later user clarification was used for the summary.
-- **Lunch (approx. 12:00 p.m.)** — Lyla has a hockey team meeting that she cannot miss.
-  - **Source wording:** “Tuesday, December 1: Lyla has a hockey team meeting at lunch that she cannot miss.” — consolidated text in `List for whileI am in Florida.txt`.
-  - Noon is an approximate time for “at lunch”; the source does not give a clock time.
-- **6:00 p.m.** — Dinner.
-  - **Source wording:** “Dinner each night is 6:00 pm” — user clarification.
-- **9:45 p.m.** — Scott plays hockey at CAA.
-  - **Source wording:** “Scott Plays hockey tuesday 09:45 CAA” — user message.
-  - **Clarification:** “PM” — user response confirming the period.
-
-## Wednesday, December 2
-
-- **Approx. 5:00 p.m. (suggested, before hockey)** — Scott makes sure all the bedding is ready for Rod. The time is an estimate.
-  - **Source wording:** “On wednesday scott will need to make sure all the bedding is ready for rod” — user message.
-  - The user specified Wednesday but no time. 5:00 p.m. was added as a suggested time before the known 7:15 p.m. hockey.
-- **Approx. 5:30 p.m. (suggested)** — Decide and test how Lyla can reach Rod in an emergency; consider a backup contact method.
-  - **Source wording:** “we need to figure out a way for lyla to contact rod in case of emergency” — user message.
-  - **Clarification:** “lylas phone is out for repairs” — user response.
-  - **Clarification:** “she has a phone and can communicate via apps over wifi need to figure out which app” — user response.
-  - **Clarification:** Rod's number “Can be saved or written down” — user response.
-  - **Clarification:** “rods number is 647-212-6940” — user message.
-  - 5:30 p.m. is only an estimated planning time, not supplied by the user.
-- **6:00 p.m.** — Dinner.
-  - **Source wording:** “Dinner each night is 6:00 pm” — user clarification.
-- **7:15 p.m.** — Scott plays Badgers hockey.
-  - **Source wording:** “Scott plays Badgers hockey 7:15 pm wednesday” — user message.
 
 ## Thursday, December 3
 

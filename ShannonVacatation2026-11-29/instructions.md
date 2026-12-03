@@ -109,3 +109,6 @@ This file records the user's exact requests and clarifications, followed by the 
 34. **Request:** “on thursday lyla has an ortho appointment at 2:50”
     **Clarification:** “pm”
     **What I did:** Added Lyla's orthodontist appointment at 2:50 p.m. Thursday to `summary.md` and `citations.md`, and flagged the location and tournament coordination as unconfirmed.
+
+35. **Request:** “remove any dates that are in the past”
+    **What I did:** Removed the Monday, Tuesday, and Wednesday schedule sections from `summary.md`, `Rod.md`, and `citations.md`, and updated the summary period to the remaining dates, Thursday through Saturday.
