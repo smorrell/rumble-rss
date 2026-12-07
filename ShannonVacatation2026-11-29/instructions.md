@@ -115,3 +115,9 @@ This file records the user's exact requests and clarifications, followed by the 
 
 36. **Request:** “remove any dates that are in the past”
     **What I did:** Removed Thursday's completed morning tournament departure, games, and 2:50 p.m. orthodontist appointment from `summary.md` and `citations.md`; retained the remaining Thursday-evening and later plans.
+
+37. **Request:** “The rod.md file should be date and times with a brief summary”
+    **What I did:** Reformatted `Rod.md` as a concise Date / Time / Summary table and retained the unresolved Saturday Molly-care handoff.
+
+38. **Request:** “here is more informatio for rod.md, there may be duplicates” followed by additional spoken care and household instructions.
+    **What I did:** Updated `Rod.md` with the detailed Molly routine and walk route, Lyla's school and bedtime instructions, Saturday pickup/practice details, contact and travel information, TV instructions, and deduplicated schedule items.
