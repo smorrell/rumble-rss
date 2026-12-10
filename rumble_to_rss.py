@@ -45,12 +45,22 @@ class ChannelConfig:
     image_label: str
     max_duration_minutes: int
     paused: bool = False
+    excluded_terms: tuple[str, ...] = ()
 
 
 CHANNEL_CONFIG_PATH = os.path.join(REPO_PATH, "channels.json")
 with open(CHANNEL_CONFIG_PATH, encoding="utf-8") as channel_config_file:
     CHANNELS = [
-        ChannelConfig(**channel_data)
+        ChannelConfig(
+            **{
+                **{
+                    key: value
+                    for key, value in channel_data.items()
+                    if key != "excludedTerms"
+                },
+                "excluded_terms": tuple(channel_data.get("excludedTerms", [])),
+            }
+        )
         for channel_data in json.load(channel_config_file)
     ]
 YOUTUBE_MAX_VIDEOS = 5
@@ -397,6 +407,17 @@ def format_episode_title(item, video_id):
     return f"{prefix} - {title}" if prefix else title
 
 
+def excluded_title_term(title, channel):
+    """Return a configured excluded term found in a title, case-insensitively."""
+    if not isinstance(title, str) or channel is None:
+        return None
+    normalized_title = title.casefold()
+    return next(
+        (term for term in channel.excluded_terms if term.casefold() in normalized_title),
+        None,
+    )
+
+
 def format_episode_duration(duration):
     """Format seconds as an iTunes-compatible HH:MM:SS duration."""
     try:
@@ -466,6 +487,10 @@ def video_filter_reason(info, channel):
     if not isinstance(info, dict):
         return None
 
+    excluded_term = excluded_title_term(info.get("title"), channel)
+    if excluded_term:
+        return f'title contains excluded term "{excluded_term}"'
+
     retry_after = info.get("retry_after")
     if retry_after:
         try:
@@ -506,10 +531,14 @@ def write_feed(metadata):
     )
     items_container = channel
     feed_channels = {channel.url for channel in CHANNELS if not channel.paused}
+    channels_by_url = {channel.url: channel for channel in CHANNELS}
     feed_entries = [
         (metadata_key, item)
         for metadata_key, item in metadata.items()
         if item.get("channel_url") in feed_channels
+        and not excluded_title_term(
+            item.get("title"), channels_by_url.get(item.get("channel_url"))
+        )
     ]
     feed_entries.sort(key=lambda entry: entry[1].get("upload_date") or "", reverse=True)
 
@@ -666,6 +695,7 @@ def download_and_convert():
 
     def remember_filtered_video(video_url, channel, info, reason, retry=False):
         entry = {
+            "title": info.get("title") if info else None,
             "upload_date": info.get("upload_date") if info else None,
             "duration": info.get("duration") if info else None,
             "channel_url": channel.url,
@@ -687,6 +717,12 @@ def download_and_convert():
                 if filename
                 else None
             )
+            excluded_term = excluded_title_term(
+                metadata_entry.get("title") if metadata_entry else None,
+                channel,
+            )
+            if excluded_term:
+                return f'title contains excluded term "{excluded_term}"'
             if local_path and os.path.isfile(local_path):
                 return "already downloaded"
 
@@ -721,6 +757,20 @@ def download_and_convert():
                         )
                     print(
                         f"[{thread_name}] Skipping video without an ID: {video_url}."
+                    )
+                    return None
+                excluded_term = excluded_title_term(info.get("title"), channel)
+                if excluded_term:
+                    with metadata_lock:
+                        remember_filtered_video(
+                            video_url,
+                            channel,
+                            info,
+                            f'title contains excluded term "{excluded_term}"',
+                        )
+                    print(
+                        f"[{thread_name}] Skipping video {video_url}: title contains "
+                        f"excluded term {excluded_term!r}."
                     )
                     return None
                 metadata_key = video_url
