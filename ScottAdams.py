@@ -107,7 +107,7 @@ def main():
         ).strftime("%a, %d %b %Y 00:00:00 GMT")
         title = item.find("title")
         if title is not None and title.text:
-            title.text = normalize_title(title.text)
+            title.text = f"[{published.strftime('%Y-%m-%d')}] {normalize_title(title.text)}"
         item_description = item.find("description")
         if item_description is not None:
             item.remove(item_description)
