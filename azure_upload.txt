@@ -1,27 +1,27 @@
 
-===== Run started 2026-12-18T08:18:51-05:00 =====
-2026-12-18 08:18:52,607 INFO __main__: Starting upload to Azure container 'podcastmp3s'.
-2026-12-18 08:18:52,607 INFO __main__: podcastmp3s
-2026-12-18 08:18:52,609 INFO __main__: podcasttrimmeraf20240207
-2026-12-18 08:18:52,611 INFO __main__: Connecting to Azure Blob Storage.
-2026-12-18 08:18:52,775 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s?restype=REDACTED'
+===== Run started 2026-12-18T13:38:06-05:00 =====
+2026-12-18 13:38:07,166 INFO __main__: Starting upload to Azure container 'podcastmp3s'.
+2026-12-18 13:38:07,167 INFO __main__: podcastmp3s
+2026-12-18 13:38:07,168 INFO __main__: podcasttrimmeraf20240207
+2026-12-18 13:38:07,170 INFO __main__: Connecting to Azure Blob Storage.
+2026-12-18 13:38:07,352 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s?restype=REDACTED'
 Request method: 'GET'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '91eb0163-fae5-11f1-b03b-001a7dda7115'
+    'x-ms-client-request-id': '2aef4aaf-fb12-11f1-8a8d-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:52,994 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:07,579 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '0'
     'Last-Modified': 'Sat, 24 Oct 2026 15:32:11 GMT'
     'ETag': '"0x8DF31E3F91701F6"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c3fc-001e-0082-18f2-8e8921000000'
-    'x-ms-client-request-id': '91eb0163-fae5-11f1-b03b-001a7dda7115'
+    'x-ms-request-id': '44c58d2c-801e-0078-0a1e-8f6b67000000'
+    'x-ms-client-request-id': '2aef4aaf-fb12-11f1-8a8d-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-lease-status': 'REDACTED'
     'x-ms-lease-state': 'REDACTED'
@@ -31,18 +31,18 @@ Response headers:
     'x-ms-blob-public-access': 'REDACTED'
     'x-ms-default-encryption-scope': 'REDACTED'
     'x-ms-deny-encryption-scope-override': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:52 GMT'
-2026-12-18 08:18:53,032 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-angrymortgage-People-Be-SCREAMING.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:07 GMT'
+2026-12-18 13:38:07,679 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-angrymortgage-People-Be-SCREAMING.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92123217-fae5-11f1-8716-001a7dda7115'
+    'x-ms-client-request-id': '2b216cfc-fb12-11f1-841a-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,072 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:07,725 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7551788'
     'Content-Type': 'audio/mpeg'
@@ -51,8 +51,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF57914C54BD20"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c470-001e-0082-80f2-8e8921000000'
-    'x-ms-client-request-id': '92123217-fae5-11f1-8716-001a7dda7115'
+    'x-ms-request-id': '44c58ddb-801e-0078-211e-8f6b67000000'
+    'x-ms-client-request-id': '2b216cfc-fb12-11f1-841a-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -62,18 +62,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:52 GMT'
-2026-12-18 08:18:53,075 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-angrymortgage-People-Be-SCREAMING.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:07 GMT'
+2026-12-18 13:38:07,728 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-angrymortgage-People-Be-SCREAMING.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9218c807-fae5-11f1-a602-001a7dda7115'
+    'x-ms-client-request-id': '2b28d7a8-fb12-11f1-beb2-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,114 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:07,772 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7551788'
     'Content-Type': 'audio/mpeg'
@@ -82,8 +82,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF57914C54BD20"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c497-001e-0082-25f2-8e8921000000'
-    'x-ms-client-request-id': '9218c807-fae5-11f1-a602-001a7dda7115'
+    'x-ms-request-id': '44c58e15-801e-0078-551e-8f6b67000000'
+    'x-ms-client-request-id': '2b28d7a8-fb12-11f1-beb2-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -93,19 +93,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:52 GMT'
-2026-12-18 08:18:53,116 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-11-angrymortgage-People-Be-SCREAMING.mp3'.
-2026-12-18 08:18:53,208 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-CompoundCensoredOfficial-Drunk-Woman-Demands-Her-McDonald-s-Order-Then-Gets-Arrested-for-DUI-Gavin-McInnes-Cops-Robber.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:07 GMT'
+2026-12-18 13:38:07,774 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-11-angrymortgage-People-Be-SCREAMING.mp3'.
+2026-12-18 13:38:07,987 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-CompoundCensoredOfficial-Drunk-Woman-Demands-Her-McDonald-s-Order-Then-Gets-Arrested-for-DUI-Gavin-McInnes-Cops-Robber.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '922d1f91-fae5-11f1-afb9-001a7dda7115'
+    'x-ms-client-request-id': '2b506bf5-fb12-11f1-913c-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,250 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:08,029 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '23617964'
     'Content-Type': 'audio/mpeg'
@@ -114,8 +114,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF580FAF76FD44"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c528-001e-0082-2bf2-8e8921000000'
-    'x-ms-client-request-id': '922d1f91-fae5-11f1-afb9-001a7dda7115'
+    'x-ms-request-id': '44c58f13-801e-0078-3f1e-8f6b67000000'
+    'x-ms-client-request-id': '2b506bf5-fb12-11f1-913c-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -125,18 +125,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:52 GMT'
-2026-12-18 08:18:53,252 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-CompoundCensoredOfficial-Drunk-Woman-Demands-Her-McDonald-s-Order-Then-Gets-Arrested-for-DUI-Gavin-McInnes-Cops-Robber.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:07 GMT'
+2026-12-18 13:38:08,031 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-CompoundCensoredOfficial-Drunk-Woman-Demands-Her-McDonald-s-Order-Then-Gets-Arrested-for-DUI-Gavin-McInnes-Cops-Robber.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9233d380-fae5-11f1-9b39-001a7dda7115'
+    'x-ms-client-request-id': '2b572d83-fb12-11f1-9af7-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,290 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:08,070 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '23617964'
     'Content-Type': 'audio/mpeg'
@@ -145,8 +145,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF580FAF76FD44"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c556-001e-0082-56f2-8e8921000000'
-    'x-ms-client-request-id': '9233d380-fae5-11f1-9b39-001a7dda7115'
+    'x-ms-request-id': '44c58f33-801e-0078-5c1e-8f6b67000000'
+    'x-ms-client-request-id': '2b572d83-fb12-11f1-9af7-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -156,19 +156,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:52 GMT'
-2026-12-18 08:18:53,292 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-11-CompoundCensoredOfficial-Drunk-Woman-Demands-Her-McDonald-s-Order-Then-Gets-Arrested-for-DUI-Gavin-McInnes-Cops-Robber.mp3'.
-2026-12-18 08:18:53,468 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-nickjfuentes-The-DOWNFALL-of-Netanyahu.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:07 GMT'
+2026-12-18 13:38:08,071 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-11-CompoundCensoredOfficial-Drunk-Woman-Demands-Her-McDonald-s-Order-Then-Gets-Arrested-for-DUI-Gavin-McInnes-Cops-Robber.mp3'.
+2026-12-18 13:38:08,457 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-nickjfuentes-The-DOWNFALL-of-Netanyahu.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9254d889-fae5-11f1-9987-001a7dda7115'
+    'x-ms-client-request-id': '2b9826c0-fb12-11f1-ae50-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,506 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:08,499 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '48326991'
     'Content-Type': 'audio/mpeg'
@@ -177,8 +177,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF580FB0A4CABC"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c629-001e-0082-1af2-8e8921000000'
-    'x-ms-client-request-id': '9254d889-fae5-11f1-9987-001a7dda7115'
+    'x-ms-request-id': '44c590f8-801e-0078-7a1e-8f6b67000000'
+    'x-ms-client-request-id': '2b9826c0-fb12-11f1-ae50-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -188,18 +188,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:53,508 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-nickjfuentes-The-DOWNFALL-of-Netanyahu.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:08 GMT'
+2026-12-18 13:38:08,501 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-11-nickjfuentes-The-DOWNFALL-of-Netanyahu.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '925aed4b-fae5-11f1-8470-001a7dda7115'
+    'x-ms-client-request-id': '2b9edd32-fb12-11f1-ab03-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,545 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:08,538 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '48326991'
     'Content-Type': 'audio/mpeg'
@@ -208,8 +208,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF580FB0A4CABC"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c658-001e-0082-46f2-8e8921000000'
-    'x-ms-client-request-id': '925aed4b-fae5-11f1-8470-001a7dda7115'
+    'x-ms-request-id': '44c59133-801e-0078-2f1e-8f6b67000000'
+    'x-ms-client-request-id': '2b9edd32-fb12-11f1-ab03-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -219,19 +219,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:53,547 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-11-nickjfuentes-The-DOWNFALL-of-Netanyahu.mp3'.
-2026-12-18 08:18:53,589 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-angrymortgage-Renter-Nation.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:08 GMT'
+2026-12-18 13:38:08,539 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-11-nickjfuentes-The-DOWNFALL-of-Netanyahu.mp3'.
+2026-12-18 13:38:08,686 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-angrymortgage-Renter-Nation.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92674cc1-fae5-11f1-90db-001a7dda7115'
+    'x-ms-client-request-id': '2bbb1d5d-fb12-11f1-ace0-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,632 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:08,726 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '8674604'
     'Content-Type': 'audio/mpeg'
@@ -240,8 +240,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF585A71077AEF"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c6b5-001e-0082-19f2-8e8921000000'
-    'x-ms-client-request-id': '92674cc1-fae5-11f1-90db-001a7dda7115'
+    'x-ms-request-id': '44c5921c-801e-0078-011e-8f6b67000000'
+    'x-ms-client-request-id': '2bbb1d5d-fb12-11f1-ace0-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -251,18 +251,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:53,634 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-angrymortgage-Renter-Nation.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:08 GMT'
+2026-12-18 13:38:08,729 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-angrymortgage-Renter-Nation.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '926e12f3-fae5-11f1-a7f4-001a7dda7115'
+    'x-ms-client-request-id': '2bc19a1d-fb12-11f1-bf8d-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,673 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:08,767 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '8674604'
     'Content-Type': 'audio/mpeg'
@@ -271,8 +271,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF585A71077AEF"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c6e4-001e-0082-44f2-8e8921000000'
-    'x-ms-client-request-id': '926e12f3-fae5-11f1-a7f4-001a7dda7115'
+    'x-ms-request-id': '44c59240-801e-0078-231e-8f6b67000000'
+    'x-ms-client-request-id': '2bc19a1d-fb12-11f1-bf8d-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -282,19 +282,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:53,674 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-12-angrymortgage-Renter-Nation.mp3'.
-2026-12-18 08:18:53,747 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-CompoundCensoredOfficial-She-Billed-Medicaid-Millions-Then-Bought-Mansions-Jet-Skis-and-a-Rolls-Royce.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:08 GMT'
+2026-12-18 13:38:08,769 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-12-angrymortgage-Renter-Nation.mp3'.
+2026-12-18 13:38:08,952 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-CompoundCensoredOfficial-She-Billed-Medicaid-Millions-Then-Bought-Mansions-Jet-Skis-and-a-Rolls-Royce.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '927f5a4c-fae5-11f1-9758-001a7dda7115'
+    'x-ms-client-request-id': '2be3aee1-fb12-11f1-9a92-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,785 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:08,994 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '17636396'
     'Content-Type': 'audio/mpeg'
@@ -303,8 +303,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF589EDC9E75D8"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c773-001e-0082-47f2-8e8921000000'
-    'x-ms-client-request-id': '927f5a4c-fae5-11f1-9758-001a7dda7115'
+    'x-ms-request-id': '44c5931e-801e-0078-651e-8f6b67000000'
+    'x-ms-client-request-id': '2be3aee1-fb12-11f1-9a92-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -314,18 +314,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:53,786 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-CompoundCensoredOfficial-She-Billed-Medicaid-Millions-Then-Bought-Mansions-Jet-Skis-and-a-Rolls-Royce.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:08 GMT'
+2026-12-18 13:38:08,996 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-CompoundCensoredOfficial-She-Billed-Medicaid-Millions-Then-Bought-Mansions-Jet-Skis-and-a-Rolls-Royce.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92855bbc-fae5-11f1-a26d-001a7dda7115'
+    'x-ms-client-request-id': '2bea70e1-fb12-11f1-818e-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,825 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:09,039 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '17636396'
     'Content-Type': 'audio/mpeg'
@@ -334,8 +334,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF589EDC9E75D8"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c7a9-001e-0082-75f2-8e8921000000'
-    'x-ms-client-request-id': '92855bbc-fae5-11f1-a26d-001a7dda7115'
+    'x-ms-request-id': '44c59352-801e-0078-151e-8f6b67000000'
+    'x-ms-client-request-id': '2bea70e1-fb12-11f1-818e-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -345,19 +345,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:53,826 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-12-CompoundCensoredOfficial-She-Billed-Medicaid-Millions-Then-Bought-Mansions-Jet-Skis-and-a-Rolls-Royce.mp3'.
-2026-12-18 08:18:53,874 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-TheBrancaShow-Helen-Andrews-Critics-Attacked-Her-and-Proved-Her-Point-Feat-Joe-Rogan.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:08 GMT'
+2026-12-18 13:38:09,041 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-12-CompoundCensoredOfficial-She-Billed-Medicaid-Millions-Then-Bought-Mansions-Jet-Skis-and-a-Rolls-Royce.mp3'.
+2026-12-18 13:38:09,188 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-TheBrancaShow-Helen-Andrews-Critics-Attacked-Her-and-Proved-Her-Point-Feat-Joe-Rogan.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9292b9ff-fae5-11f1-ac81-001a7dda7115'
+    'x-ms-client-request-id': '2c07c184-fb12-11f1-ae74-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,915 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:09,227 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '9068588'
     'Content-Type': 'audio/mpeg'
@@ -366,8 +366,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF589EDCE62284"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c809-001e-0082-52f2-8e8921000000'
-    'x-ms-client-request-id': '9292b9ff-fae5-11f1-ac81-001a7dda7115'
+    'x-ms-request-id': '44c59427-801e-0078-521e-8f6b67000000'
+    'x-ms-client-request-id': '2c07c184-fb12-11f1-ae74-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -377,18 +377,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:53,916 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-TheBrancaShow-Helen-Andrews-Critics-Attacked-Her-and-Proved-Her-Point-Feat-Joe-Rogan.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:08 GMT'
+2026-12-18 13:38:09,229 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-TheBrancaShow-Helen-Andrews-Critics-Attacked-Her-and-Proved-Her-Point-Feat-Joe-Rogan.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '929934f6-fae5-11f1-921b-001a7dda7115'
+    'x-ms-client-request-id': '2c0df973-fb12-11f1-a8f1-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:53,955 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:09,268 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '9068588'
     'Content-Type': 'audio/mpeg'
@@ -397,8 +397,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF589EDCE62284"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c83e-001e-0082-05f2-8e8921000000'
-    'x-ms-client-request-id': '929934f6-fae5-11f1-921b-001a7dda7115'
+    'x-ms-request-id': '44c5945b-801e-0078-011e-8f6b67000000'
+    'x-ms-client-request-id': '2c0df973-fb12-11f1-a8f1-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -408,19 +408,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:53,957 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-12-TheBrancaShow-Helen-Andrews-Critics-Attacked-Her-and-Proved-Her-Point-Feat-Joe-Rogan.mp3'.
-2026-12-18 08:18:54,026 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-TheBrancaShow-The-Victim-Box-Why-Offenders-Get-Sympathy-and-Defenders-Get-Blamed.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:08 GMT'
+2026-12-18 13:38:09,270 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-12-TheBrancaShow-Helen-Andrews-Critics-Attacked-Her-and-Proved-Her-Point-Feat-Joe-Rogan.mp3'.
+2026-12-18 13:38:09,481 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-TheBrancaShow-The-Victim-Box-Why-Offenders-Get-Sympathy-and-Defenders-Get-Blamed.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92a9f920-fae5-11f1-91e0-001a7dda7115'
+    'x-ms-client-request-id': '2c346c22-fb12-11f1-bf28-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,064 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:09,520 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '16820012'
     'Content-Type': 'audio/mpeg'
@@ -429,8 +429,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF58D2F91DE618"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c8c7-001e-0082-08f2-8e8921000000'
-    'x-ms-client-request-id': '92a9f920-fae5-11f1-91e0-001a7dda7115'
+    'x-ms-request-id': '44c59555-801e-0078-601e-8f6b67000000'
+    'x-ms-client-request-id': '2c346c22-fb12-11f1-bf28-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -440,18 +440,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:54,066 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-TheBrancaShow-The-Victim-Box-Why-Offenders-Get-Sympathy-and-Defenders-Get-Blamed.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:09,523 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-12-TheBrancaShow-The-Victim-Box-Why-Offenders-Get-Sympathy-and-Defenders-Get-Blamed.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92affd86-fae5-11f1-9620-001a7dda7115'
+    'x-ms-client-request-id': '2c3acb47-fb12-11f1-a1db-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,107 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:09,562 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '16820012'
     'Content-Type': 'audio/mpeg'
@@ -460,8 +460,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF58D2F91DE618"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c903-001e-0082-42f2-8e8921000000'
-    'x-ms-client-request-id': '92affd86-fae5-11f1-9620-001a7dda7115'
+    'x-ms-request-id': '44c59587-801e-0078-0b1e-8f6b67000000'
+    'x-ms-client-request-id': '2c3acb47-fb12-11f1-a1db-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -471,19 +471,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:54,108 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-12-TheBrancaShow-The-Victim-Box-Why-Offenders-Get-Sympathy-and-Defenders-Get-Blamed.mp3'.
-2026-12-18 08:18:54,147 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-angrymortgage-The-Housing-Market-s-Biggest-Red-Flag.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:09,564 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-12-TheBrancaShow-The-Victim-Box-Why-Offenders-Get-Sympathy-and-Defenders-Get-Blamed.mp3'.
+2026-12-18 13:38:09,718 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-angrymortgage-The-Housing-Market-s-Biggest-Red-Flag.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92bc7d8b-fae5-11f1-bbe6-001a7dda7115'
+    'x-ms-client-request-id': '2c58a10c-fb12-11f1-9d7a-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,191 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:09,759 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '8165804'
     'Content-Type': 'audio/mpeg'
@@ -492,8 +492,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF599E7B121ABD"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c94d-001e-0082-09f2-8e8921000000'
-    'x-ms-client-request-id': '92bc7d8b-fae5-11f1-bbe6-001a7dda7115'
+    'x-ms-request-id': '44c5962d-801e-0078-181e-8f6b67000000'
+    'x-ms-client-request-id': '2c58a10c-fb12-11f1-9d7a-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -503,18 +503,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:54,193 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-angrymortgage-The-Housing-Market-s-Biggest-Red-Flag.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:09,761 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-angrymortgage-The-Housing-Market-s-Biggest-Red-Flag.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92c37a96-fae5-11f1-9b06-001a7dda7115'
+    'x-ms-client-request-id': '2c5f2c39-fb12-11f1-bac7-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,232 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:09,799 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '8165804'
     'Content-Type': 'audio/mpeg'
@@ -523,8 +523,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF599E7B121ABD"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c97d-001e-0082-35f2-8e8921000000'
-    'x-ms-client-request-id': '92c37a96-fae5-11f1-9b06-001a7dda7115'
+    'x-ms-request-id': '44c59657-801e-0078-3e1e-8f6b67000000'
+    'x-ms-client-request-id': '2c5f2c39-fb12-11f1-bac7-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -534,19 +534,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:54,233 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-13-angrymortgage-The-Housing-Market-s-Biggest-Red-Flag.mp3'.
-2026-12-18 08:18:54,284 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-angrymortgage-Why-Are-They-Leaving.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:09,801 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-13-angrymortgage-The-Housing-Market-s-Biggest-Red-Flag.mp3'.
+2026-12-18 13:38:09,944 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-angrymortgage-Why-Are-They-Leaving.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92d148fa-fae5-11f1-ab65-001a7dda7115'
+    'x-ms-client-request-id': '2c7b0be7-fb12-11f1-861c-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,321 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:09,984 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '8584364'
     'Content-Type': 'audio/mpeg'
@@ -555,8 +555,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF59ED4DE91EC0"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4c9e9-001e-0082-1af2-8e8921000000'
-    'x-ms-client-request-id': '92d148fa-fae5-11f1-ab65-001a7dda7115'
+    'x-ms-request-id': '44c596e3-801e-0078-3d1e-8f6b67000000'
+    'x-ms-client-request-id': '2c7b0be7-fb12-11f1-861c-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -566,18 +566,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:54,323 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-angrymortgage-Why-Are-They-Leaving.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:09,986 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-angrymortgage-Why-Are-They-Leaving.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92d74501-fae5-11f1-8257-001a7dda7115'
+    'x-ms-client-request-id': '2c81788c-fb12-11f1-9a77-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,366 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:10,031 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '8584364'
     'Content-Type': 'audio/mpeg'
@@ -586,8 +586,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF59ED4DE91EC0"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4ca1a-001e-0082-4bf2-8e8921000000'
-    'x-ms-client-request-id': '92d74501-fae5-11f1-8257-001a7dda7115'
+    'x-ms-request-id': '44c59715-801e-0078-671e-8f6b67000000'
+    'x-ms-client-request-id': '2c81788c-fb12-11f1-9a77-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -597,19 +597,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:53 GMT'
-2026-12-18 08:18:54,367 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-13-angrymortgage-Why-Are-They-Leaving.mp3'.
-2026-12-18 08:18:54,413 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-TheBrancaShow-Brooklyn-Subway-Killing-Trump-Says-Mamdani-Should-Call.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:10,032 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-13-angrymortgage-Why-Are-They-Leaving.mp3'.
+2026-12-18 13:38:10,184 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-TheBrancaShow-Brooklyn-Subway-Killing-Trump-Says-Mamdani-Should-Call.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92e511b4-fae5-11f1-bc15-001a7dda7115'
+    'x-ms-client-request-id': '2c9f9ea4-fb12-11f1-9c10-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,452 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:10,226 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '10121132'
     'Content-Type': 'audio/mpeg'
@@ -618,8 +618,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF599E7C19AEBB"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4ca69-001e-0082-14f2-8e8921000000'
-    'x-ms-client-request-id': '92e511b4-fae5-11f1-bc15-001a7dda7115'
+    'x-ms-request-id': '44c597ac-801e-0078-731e-8f6b67000000'
+    'x-ms-client-request-id': '2c9f9ea4-fb12-11f1-9c10-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -629,18 +629,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:54,454 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-TheBrancaShow-Brooklyn-Subway-Killing-Trump-Says-Mamdani-Should-Call.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:10,228 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-13-TheBrancaShow-Brooklyn-Subway-Killing-Trump-Says-Mamdani-Should-Call.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92eb3dc0-fae5-11f1-9e9f-001a7dda7115'
+    'x-ms-client-request-id': '2ca673f3-fb12-11f1-ac3e-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,491 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:10,270 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '10121132'
     'Content-Type': 'audio/mpeg'
@@ -649,8 +649,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF599E7C19AEBB"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4ca96-001e-0082-3cf2-8e8921000000'
-    'x-ms-client-request-id': '92eb3dc0-fae5-11f1-9e9f-001a7dda7115'
+    'x-ms-request-id': '44c597d7-801e-0078-171e-8f6b67000000'
+    'x-ms-client-request-id': '2ca673f3-fb12-11f1-ac3e-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -660,19 +660,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:54,493 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-13-TheBrancaShow-Brooklyn-Subway-Killing-Trump-Says-Mamdani-Should-Call.mp3'.
-2026-12-18 08:18:54,529 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-angrymortgage-American-Mortgage-Rates-Are-Nuts.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:10,272 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-13-TheBrancaShow-Brooklyn-Subway-Killing-Trump-Says-Mamdani-Should-Call.mp3'.
+2026-12-18 13:38:10,392 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-angrymortgage-American-Mortgage-Rates-Are-Nuts.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92f6a7ff-fae5-11f1-a230-001a7dda7115'
+    'x-ms-client-request-id': '2cbf787d-fb12-11f1-b9aa-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,567 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:10,430 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7181996'
     'Content-Type': 'audio/mpeg'
@@ -681,8 +681,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF59ED4E50F8F5"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4cade-001e-0082-80f2-8e8921000000'
-    'x-ms-client-request-id': '92f6a7ff-fae5-11f1-a230-001a7dda7115'
+    'x-ms-request-id': '44c5986a-801e-0078-201e-8f6b67000000'
+    'x-ms-client-request-id': '2cbf787d-fb12-11f1-b9aa-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -692,18 +692,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:54,568 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-angrymortgage-American-Mortgage-Rates-Are-Nuts.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:09 GMT'
+2026-12-18 13:38:10,432 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-angrymortgage-American-Mortgage-Rates-Are-Nuts.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '92fca9b4-fae5-11f1-bb0e-001a7dda7115'
+    'x-ms-client-request-id': '2cc59736-fb12-11f1-ad2d-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:54,606 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:10,476 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7181996'
     'Content-Type': 'audio/mpeg'
@@ -712,8 +712,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF59ED4E50F8F5"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4cb05-001e-0082-25f2-8e8921000000'
-    'x-ms-client-request-id': '92fca9b4-fae5-11f1-bb0e-001a7dda7115'
+    'x-ms-request-id': '44c59888-801e-0078-381e-8f6b67000000'
+    'x-ms-client-request-id': '2cc59736-fb12-11f1-ad2d-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -723,19 +723,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:54,608 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-14-angrymortgage-American-Mortgage-Rates-Are-Nuts.mp3'.
-2026-12-18 08:18:55,093 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-nickjfuentes-I-M-CANCELLING-THE-SUPERCHATS.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:10 GMT'
+2026-12-18 13:38:10,478 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-14-angrymortgage-American-Mortgage-Rates-Are-Nuts.mp3'.
+2026-12-18 13:38:11,272 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-nickjfuentes-I-M-CANCELLING-THE-SUPERCHATS.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '934cd136-fae5-11f1-ae0c-001a7dda7115'
+    'x-ms-client-request-id': '2d45b0a6-fb12-11f1-b1ea-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,133 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:11,319 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '104470316'
     'Content-Type': 'audio/mpeg'
@@ -743,8 +743,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF59ED525AEB96"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4cd7c-001e-0082-5af2-8e8921000000'
-    'x-ms-client-request-id': '934cd136-fae5-11f1-ae0c-001a7dda7115'
+    'x-ms-request-id': '44c59bb6-801e-0078-781e-8f6b67000000'
+    'x-ms-client-request-id': '2d45b0a6-fb12-11f1-b1ea-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -754,18 +754,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:55,136 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-nickjfuentes-I-M-CANCELLING-THE-SUPERCHATS.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:10 GMT'
+2026-12-18 13:38:11,321 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-nickjfuentes-I-M-CANCELLING-THE-SUPERCHATS.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '93534f42-fae5-11f1-af9a-001a7dda7115'
+    'x-ms-client-request-id': '2d4d37e1-fb12-11f1-978d-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,179 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:11,361 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '104470316'
     'Content-Type': 'audio/mpeg'
@@ -773,8 +773,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF59ED525AEB96"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4cdb4-001e-0082-0cf2-8e8921000000'
-    'x-ms-client-request-id': '93534f42-fae5-11f1-af9a-001a7dda7115'
+    'x-ms-request-id': '44c59bf0-801e-0078-2a1e-8f6b67000000'
+    'x-ms-client-request-id': '2d4d37e1-fb12-11f1-978d-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -784,19 +784,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:55,181 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-14-nickjfuentes-I-M-CANCELLING-THE-SUPERCHATS.mp3'.
-2026-12-18 08:18:55,232 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-TheBrancaShow-Trump-on-Iran-We-Can-Finish-Them-Off-Whenever-We-Want.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:10 GMT'
+2026-12-18 13:38:11,363 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-14-nickjfuentes-I-M-CANCELLING-THE-SUPERCHATS.mp3'.
+2026-12-18 13:38:11,460 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-TheBrancaShow-Trump-on-Iran-We-Can-Finish-Them-Off-Whenever-We-Want.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9361eacb-fae5-11f1-832e-001a7dda7115'
+    'x-ms-client-request-id': '2d62606f-fb12-11f1-bd13-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,270 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:11,499 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7900844'
     'Content-Type': 'audio/mpeg'
@@ -805,8 +805,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF59ED529BD80D"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4ce1d-001e-0082-6af2-8e8921000000'
-    'x-ms-client-request-id': '9361eacb-fae5-11f1-832e-001a7dda7115'
+    'x-ms-request-id': '44c59c7a-801e-0078-261e-8f6b67000000'
+    'x-ms-client-request-id': '2d62606f-fb12-11f1-bd13-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -816,18 +816,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:55,273 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-TheBrancaShow-Trump-on-Iran-We-Can-Finish-Them-Off-Whenever-We-Want.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:11 GMT'
+2026-12-18 13:38:11,501 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-TheBrancaShow-Trump-on-Iran-We-Can-Finish-Them-Off-Whenever-We-Want.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '93683b8e-fae5-11f1-8fe8-001a7dda7115'
+    'x-ms-client-request-id': '2d68b707-fb12-11f1-9b1e-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,319 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:11,540 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7900844'
     'Content-Type': 'audio/mpeg'
@@ -836,8 +836,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF59ED529BD80D"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4ce55-001e-0082-1bf2-8e8921000000'
-    'x-ms-client-request-id': '93683b8e-fae5-11f1-8fe8-001a7dda7115'
+    'x-ms-request-id': '44c59c9d-801e-0078-471e-8f6b67000000'
+    'x-ms-client-request-id': '2d68b707-fb12-11f1-9b1e-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -847,19 +847,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:55,321 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-14-TheBrancaShow-Trump-on-Iran-We-Can-Finish-Them-Off-Whenever-We-Want.mp3'.
-2026-12-18 08:18:55,377 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-TheBrancaShow-Why-The-12-Year-Old-Subway-KILLER-Can-t-Face-Adult-Charges-The-U-S-Crime-Disparity.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:11 GMT'
+2026-12-18 13:38:11,542 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-14-TheBrancaShow-Trump-on-Iran-We-Can-Finish-Them-Off-Whenever-We-Want.mp3'.
+2026-12-18 13:38:11,679 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-TheBrancaShow-Why-The-12-Year-Old-Subway-KILLER-Can-t-Face-Adult-Charges-The-U-S-Crime-Disparity.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '93780c89-fae5-11f1-ba3d-001a7dda7115'
+    'x-ms-client-request-id': '2d83baf0-fb12-11f1-b6b9-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,420 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:11,718 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '9926828'
     'Content-Type': 'audio/mpeg'
@@ -868,8 +868,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5A634D79E040"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4cec3-001e-0082-02f2-8e8921000000'
-    'x-ms-client-request-id': '93780c89-fae5-11f1-ba3d-001a7dda7115'
+    'x-ms-request-id': '44c59d42-801e-0078-581e-8f6b67000000'
+    'x-ms-client-request-id': '2d83baf0-fb12-11f1-b6b9-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -879,18 +879,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:54 GMT'
-2026-12-18 08:18:55,422 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-TheBrancaShow-Why-The-12-Year-Old-Subway-KILLER-Can-t-Face-Adult-Charges-The-U-S-Crime-Disparity.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:11 GMT'
+2026-12-18 13:38:11,720 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-14-TheBrancaShow-Why-The-12-Year-Old-Subway-KILLER-Can-t-Face-Adult-Charges-The-U-S-Crime-Disparity.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '937f0904-fae5-11f1-a55a-001a7dda7115'
+    'x-ms-client-request-id': '2d8a1782-fb12-11f1-a8b7-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,462 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:11,764 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '9926828'
     'Content-Type': 'audio/mpeg'
@@ -899,8 +899,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5A634D79E040"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4cf07-001e-0082-3bf2-8e8921000000'
-    'x-ms-client-request-id': '937f0904-fae5-11f1-a55a-001a7dda7115'
+    'x-ms-request-id': '44c59d7a-801e-0078-041e-8f6b67000000'
+    'x-ms-client-request-id': '2d8a1782-fb12-11f1-a8b7-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -910,19 +910,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:55,464 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-14-TheBrancaShow-Why-The-12-Year-Old-Subway-KILLER-Can-t-Face-Adult-Charges-The-U-S-Crime-Disparity.mp3'.
-2026-12-18 08:18:55,494 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-angrymortgage-Calling-All-CMI-Insiders.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:11 GMT'
+2026-12-18 13:38:11,765 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-14-TheBrancaShow-Why-The-12-Year-Old-Subway-KILLER-Can-t-Face-Adult-Charges-The-U-S-Crime-Disparity.mp3'.
+2026-12-18 13:38:11,846 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-angrymortgage-Calling-All-CMI-Insiders.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9389e317-fae5-11f1-9bb3-001a7dda7115'
+    'x-ms-client-request-id': '2d9d426d-fb12-11f1-8173-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,537 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:11,884 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '3577772'
     'Content-Type': 'audio/mpeg'
@@ -931,8 +931,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C733FD38763"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4cf64-001e-0082-0df2-8e8921000000'
-    'x-ms-client-request-id': '9389e317-fae5-11f1-9bb3-001a7dda7115'
+    'x-ms-request-id': '44c59e14-801e-0078-161e-8f6b67000000'
+    'x-ms-client-request-id': '2d9d426d-fb12-11f1-8173-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -942,18 +942,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:55,539 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-angrymortgage-Calling-All-CMI-Insiders.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:11 GMT'
+2026-12-18 13:38:11,886 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-angrymortgage-Calling-All-CMI-Insiders.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9390de44-fae5-11f1-a259-001a7dda7115'
+    'x-ms-client-request-id': '2da355e9-fb12-11f1-a05a-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,582 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:11,923 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '3577772'
     'Content-Type': 'audio/mpeg'
@@ -962,8 +962,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C733FD38763"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4cfa7-001e-0082-4cf2-8e8921000000'
-    'x-ms-client-request-id': '9390de44-fae5-11f1-a259-001a7dda7115'
+    'x-ms-request-id': '44c59e56-801e-0078-4a1e-8f6b67000000'
+    'x-ms-client-request-id': '2da355e9-fb12-11f1-a05a-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -973,19 +973,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:55,584 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-15-angrymortgage-Calling-All-CMI-Insiders.mp3'.
-2026-12-18 08:18:55,734 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-CompoundCensoredOfficial-This-is-Getting-PATHETIC-Gavin-McInnes-Explains-Why-Most-Celebrities-Are-TERRIBLE-Storytellers.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:11 GMT'
+2026-12-18 13:38:11,924 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-15-angrymortgage-Calling-All-CMI-Insiders.mp3'.
+2026-12-18 13:38:12,215 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-CompoundCensoredOfficial-This-is-Getting-PATHETIC-Gavin-McInnes-Explains-Why-Most-Celebrities-Are-TERRIBLE-Storytellers.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '93ae9e33-fae5-11f1-aea5-001a7dda7115'
+    'x-ms-client-request-id': '2dd5a4dc-fb12-11f1-ac9c-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,775 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:12,255 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '28017836'
     'Content-Type': 'audio/mpeg'
@@ -994,8 +994,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C7340914DCD"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d09f-001e-0082-2ef2-8e8921000000'
-    'x-ms-client-request-id': '93ae9e33-fae5-11f1-aea5-001a7dda7115'
+    'x-ms-request-id': '44c5a07a-801e-0078-471e-8f6b67000000'
+    'x-ms-client-request-id': '2dd5a4dc-fb12-11f1-ac9c-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1005,18 +1005,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:55,777 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-CompoundCensoredOfficial-This-is-Getting-PATHETIC-Gavin-McInnes-Explains-Why-Most-Celebrities-Are-TERRIBLE-Storytellers.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:11 GMT'
+2026-12-18 13:38:12,257 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-CompoundCensoredOfficial-This-is-Getting-PATHETIC-Gavin-McInnes-Explains-Why-Most-Celebrities-Are-TERRIBLE-Storytellers.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '93b524e0-fae5-11f1-abaf-001a7dda7115'
+    'x-ms-client-request-id': '2ddc0e51-fb12-11f1-a23f-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:55,815 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:12,294 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '28017836'
     'Content-Type': 'audio/mpeg'
@@ -1025,8 +1025,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C7340914DCD"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d0cf-001e-0082-54f2-8e8921000000'
-    'x-ms-client-request-id': '93b524e0-fae5-11f1-abaf-001a7dda7115'
+    'x-ms-request-id': '44c5a0b8-801e-0078-051e-8f6b67000000'
+    'x-ms-client-request-id': '2ddc0e51-fb12-11f1-a23f-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1036,19 +1036,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:55,817 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-15-CompoundCensoredOfficial-This-is-Getting-PATHETIC-Gavin-McInnes-Explains-Why-Most-Celebrities-Are-TERRIBLE-Storytellers.mp3'.
-2026-12-18 08:18:56,088 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-nickjfuentes-Shooter-Opens-Fire-at-Milwaukee-Mosque.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:11 GMT'
+2026-12-18 13:38:12,296 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-15-CompoundCensoredOfficial-This-is-Getting-PATHETIC-Gavin-McInnes-Explains-Why-Most-Celebrities-Are-TERRIBLE-Storytellers.mp3'.
+2026-12-18 13:38:12,693 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-nickjfuentes-Shooter-Opens-Fire-at-Milwaukee-Mosque.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '93e4a1b4-fae5-11f1-841a-001a7dda7115'
+    'x-ms-client-request-id': '2e1e9373-fb12-11f1-9a3b-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,127 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:12,731 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '44090557'
     'Content-Type': 'audio/mpeg'
@@ -1057,8 +1057,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5AF9FCDE4B1A"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d23f-001e-0082-1ff2-8e8921000000'
-    'x-ms-client-request-id': '93e4a1b4-fae5-11f1-841a-001a7dda7115'
+    'x-ms-request-id': '44c5a30e-801e-0078-261e-8f6b67000000'
+    'x-ms-client-request-id': '2e1e9373-fb12-11f1-9a3b-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1068,18 +1068,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:56,129 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-nickjfuentes-Shooter-Opens-Fire-at-Milwaukee-Mosque.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:12 GMT'
+2026-12-18 13:38:12,733 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-nickjfuentes-Shooter-Opens-Fire-at-Milwaukee-Mosque.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '93eade18-fae5-11f1-9732-001a7dda7115'
+    'x-ms-client-request-id': '2e24a200-fb12-11f1-8d69-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,167 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:12,774 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '44090557'
     'Content-Type': 'audio/mpeg'
@@ -1088,8 +1088,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5AF9FCDE4B1A"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d265-001e-0082-45f2-8e8921000000'
-    'x-ms-client-request-id': '93eade18-fae5-11f1-9732-001a7dda7115'
+    'x-ms-request-id': '44c5a34e-801e-0078-601e-8f6b67000000'
+    'x-ms-client-request-id': '2e24a200-fb12-11f1-8d69-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1099,19 +1099,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:56,169 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-15-nickjfuentes-Shooter-Opens-Fire-at-Milwaukee-Mosque.mp3'.
-2026-12-18 08:18:56,243 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-TheBrancaShow-Trump-Sent-Special-Forces-for-Maduro-Biden-Sent-Envoys.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:12 GMT'
+2026-12-18 13:38:12,775 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-15-nickjfuentes-Shooter-Opens-Fire-at-Milwaukee-Mosque.mp3'.
+2026-12-18 13:38:12,984 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-TheBrancaShow-Trump-Sent-Special-Forces-for-Maduro-Biden-Sent-Envoys.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '93fc4770-fae5-11f1-8846-001a7dda7115'
+    'x-ms-client-request-id': '2e4aeb3b-fb12-11f1-b4d9-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,280 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:13,023 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '12866732'
     'Content-Type': 'audio/mpeg'
@@ -1120,8 +1120,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5ABF13DC7E43"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d2f2-001e-0082-3bf2-8e8921000000'
-    'x-ms-client-request-id': '93fc4770-fae5-11f1-8846-001a7dda7115'
+    'x-ms-request-id': '44c5a43f-801e-0078-391e-8f6b67000000'
+    'x-ms-client-request-id': '2e4aeb3b-fb12-11f1-b4d9-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1131,18 +1131,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:56,282 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-TheBrancaShow-Trump-Sent-Special-Forces-for-Maduro-Biden-Sent-Envoys.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:12 GMT'
+2026-12-18 13:38:13,025 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-15-TheBrancaShow-Trump-Sent-Special-Forces-for-Maduro-Biden-Sent-Envoys.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '940236c4-fae5-11f1-a75c-001a7dda7115'
+    'x-ms-client-request-id': '2e513450-fb12-11f1-9ff5-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,327 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:13,065 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '12866732'
     'Content-Type': 'audio/mpeg'
@@ -1151,8 +1151,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5ABF13DC7E43"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d327-001e-0082-6cf2-8e8921000000'
-    'x-ms-client-request-id': '940236c4-fae5-11f1-a75c-001a7dda7115'
+    'x-ms-request-id': '44c5a462-801e-0078-5b1e-8f6b67000000'
+    'x-ms-client-request-id': '2e513450-fb12-11f1-9ff5-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1162,19 +1162,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:56,329 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-15-TheBrancaShow-Trump-Sent-Special-Forces-for-Maduro-Biden-Sent-Envoys.mp3'.
-2026-12-18 08:18:56,380 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-angrymortgage-Real-Estate-CRAZINSS-NEVER-Ends.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:12 GMT'
+2026-12-18 13:38:13,067 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-15-TheBrancaShow-Trump-Sent-Special-Forces-for-Maduro-Biden-Sent-Envoys.mp3'.
+2026-12-18 13:38:13,185 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-angrymortgage-Real-Estate-CRAZINSS-NEVER-Ends.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '94111e3a-fae5-11f1-91fa-001a7dda7115'
+    'x-ms-client-request-id': '2e69a2e2-fb12-11f1-a91e-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,425 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:13,228 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7957292'
     'Content-Type': 'audio/mpeg'
@@ -1183,8 +1183,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C73414AAF44"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d3a6-001e-0082-60f2-8e8921000000'
-    'x-ms-client-request-id': '94111e3a-fae5-11f1-91fa-001a7dda7115'
+    'x-ms-request-id': '44c5a50f-801e-0078-751e-8f6b67000000'
+    'x-ms-client-request-id': '2e69a2e2-fb12-11f1-a91e-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1194,18 +1194,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:55 GMT'
-2026-12-18 08:18:56,427 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-angrymortgage-Real-Estate-CRAZINSS-NEVER-Ends.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:12 GMT'
+2026-12-18 13:38:13,230 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-angrymortgage-Real-Estate-CRAZINSS-NEVER-Ends.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '94184985-fae5-11f1-8140-001a7dda7115'
+    'x-ms-client-request-id': '2e706f3e-fb12-11f1-9434-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,465 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:13,268 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7957292'
     'Content-Type': 'audio/mpeg'
@@ -1214,8 +1214,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C73414AAF44"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d3d3-001e-0082-0bf2-8e8921000000'
-    'x-ms-client-request-id': '94184985-fae5-11f1-8140-001a7dda7115'
+    'x-ms-request-id': '44c5a531-801e-0078-141e-8f6b67000000'
+    'x-ms-client-request-id': '2e706f3e-fb12-11f1-9434-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1225,19 +1225,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:56,467 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-16-angrymortgage-Real-Estate-CRAZINSS-NEVER-Ends.mp3'.
-2026-12-18 08:18:56,576 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-CompoundCensoredOfficial-Don-Lemon-Gets-HUMILIATED-When-Lawyer-Challenges-Him-on-His-Coverage-of-Jacky-Liang-s-BRUTAL-Murder.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:12 GMT'
+2026-12-18 13:38:13,270 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-16-angrymortgage-Real-Estate-CRAZINSS-NEVER-Ends.mp3'.
+2026-12-18 13:38:13,512 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-CompoundCensoredOfficial-Don-Lemon-Gets-HUMILIATED-When-Lawyer-Challenges-Him-on-His-Coverage-of-Jacky-Liang-s-BRUTAL-Murder.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '942f0bca-fae5-11f1-8ff8-001a7dda7115'
+    'x-ms-client-request-id': '2e9b8993-fb12-11f1-a47a-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,613 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:13,549 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '22856108'
     'Content-Type': 'audio/mpeg'
@@ -1246,8 +1246,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C7341F6EB70"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d486-001e-0082-2ef2-8e8921000000'
-    'x-ms-client-request-id': '942f0bca-fae5-11f1-8ff8-001a7dda7115'
+    'x-ms-request-id': '44c5a635-801e-0078-031e-8f6b67000000'
+    'x-ms-client-request-id': '2e9b8993-fb12-11f1-a47a-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1257,18 +1257,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:56,616 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-CompoundCensoredOfficial-Don-Lemon-Gets-HUMILIATED-When-Lawyer-Challenges-Him-on-His-Coverage-of-Jacky-Liang-s-BRUTAL-Murder.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:13 GMT'
+2026-12-18 13:38:13,552 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-CompoundCensoredOfficial-Don-Lemon-Gets-HUMILIATED-When-Lawyer-Challenges-Him-on-His-Coverage-of-Jacky-Liang-s-BRUTAL-Murder.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9435165c-fae5-11f1-ab2d-001a7dda7115'
+    'x-ms-client-request-id': '2ea1871a-fb12-11f1-a071-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,656 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:13,588 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '22856108'
     'Content-Type': 'audio/mpeg'
@@ -1277,8 +1277,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C7341F6EB70"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d4c4-001e-0082-65f2-8e8921000000'
-    'x-ms-client-request-id': '9435165c-fae5-11f1-ab2d-001a7dda7115'
+    'x-ms-request-id': '44c5a65a-801e-0078-251e-8f6b67000000'
+    'x-ms-client-request-id': '2ea1871a-fb12-11f1-a071-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1288,19 +1288,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:56,657 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-16-CompoundCensoredOfficial-Don-Lemon-Gets-HUMILIATED-When-Lawyer-Challenges-Him-on-His-Coverage-of-Jacky-Liang-s-BRUTAL-Murder.mp3'.
-2026-12-18 08:18:56,843 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-nickjfuentes-ICE-Agent-Gets-Charged-By-INSANE-Queer-Prosecutor.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:13 GMT'
+2026-12-18 13:38:13,590 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-16-CompoundCensoredOfficial-Don-Lemon-Gets-HUMILIATED-When-Lawyer-Challenges-Him-on-His-Coverage-of-Jacky-Liang-s-BRUTAL-Murder.mp3'.
+2026-12-18 13:38:13,960 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-nickjfuentes-ICE-Agent-Gets-Charged-By-INSANE-Queer-Prosecutor.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9457d16b-fae5-11f1-9a43-001a7dda7115'
+    'x-ms-client-request-id': '2edfcc05-fb12-11f1-88d1-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,885 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:13,998 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '42159020'
     'Content-Type': 'audio/mpeg'
@@ -1309,8 +1309,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C73451008BA"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d5e8-001e-0082-68f2-8e8921000000'
-    'x-ms-client-request-id': '9457d16b-fae5-11f1-9a43-001a7dda7115'
+    'x-ms-request-id': '44c5a7c5-801e-0078-641e-8f6b67000000'
+    'x-ms-client-request-id': '2edfcc05-fb12-11f1-88d1-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1320,18 +1320,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:56,888 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-nickjfuentes-ICE-Agent-Gets-Charged-By-INSANE-Queer-Prosecutor.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:13 GMT'
+2026-12-18 13:38:14,000 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-nickjfuentes-ICE-Agent-Gets-Charged-By-INSANE-Queer-Prosecutor.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '945e963a-fae5-11f1-91bb-001a7dda7115'
+    'x-ms-client-request-id': '2ee603b2-fb12-11f1-b149-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:56,933 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:14,037 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '42159020'
     'Content-Type': 'audio/mpeg'
@@ -1340,8 +1340,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C73451008BA"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d62e-001e-0082-26f2-8e8921000000'
-    'x-ms-client-request-id': '945e963a-fae5-11f1-91bb-001a7dda7115'
+    'x-ms-request-id': '44c5a7e1-801e-0078-7e1e-8f6b67000000'
+    'x-ms-client-request-id': '2ee603b2-fb12-11f1-b149-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1351,19 +1351,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:56,935 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-16-nickjfuentes-ICE-Agent-Gets-Charged-By-INSANE-Queer-Prosecutor.mp3'.
-2026-12-18 08:18:57,045 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-TheBrancaShow-How-the-Ninth-Circuit-Ran-Out-the-Clock-on-Venezuelan-TPS.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:13 GMT'
+2026-12-18 13:38:14,039 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-16-nickjfuentes-ICE-Agent-Gets-Charged-By-INSANE-Queer-Prosecutor.mp3'.
+2026-12-18 13:38:14,242 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-TheBrancaShow-How-the-Ninth-Circuit-Ran-Out-the-Clock-on-Venezuelan-TPS.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '94768fba-fae5-11f1-b914-001a7dda7115'
+    'x-ms-client-request-id': '2f0aea15-fb12-11f1-b07b-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:57,084 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:14,281 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '19720364'
     'Content-Type': 'audio/mpeg'
@@ -1372,8 +1372,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C7346BD54E8"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d71b-001e-0082-79f2-8e8921000000'
-    'x-ms-client-request-id': '94768fba-fae5-11f1-b914-001a7dda7115'
+    'x-ms-request-id': '44c5a9f7-801e-0078-5a1e-8f6b67000000'
+    'x-ms-client-request-id': '2f0aea15-fb12-11f1-b07b-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1383,18 +1383,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:57,086 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-TheBrancaShow-How-the-Ninth-Circuit-Ran-Out-the-Clock-on-Venezuelan-TPS.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:13 GMT'
+2026-12-18 13:38:14,284 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-16-TheBrancaShow-How-the-Ninth-Circuit-Ran-Out-the-Clock-on-Venezuelan-TPS.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '947ce237-fae5-11f1-91e6-001a7dda7115'
+    'x-ms-client-request-id': '2f114213-fb12-11f1-840f-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:57,129 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:14,330 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '19720364'
     'Content-Type': 'audio/mpeg'
@@ -1403,8 +1403,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C7346BD54E8"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d757-001e-0082-2ef2-8e8921000000'
-    'x-ms-client-request-id': '947ce237-fae5-11f1-91e6-001a7dda7115'
+    'x-ms-request-id': '44c5aa34-801e-0078-0f1e-8f6b67000000'
+    'x-ms-client-request-id': '2f114213-fb12-11f1-840f-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1414,19 +1414,19 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:57,131 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-16-TheBrancaShow-How-the-Ninth-Circuit-Ran-Out-the-Clock-on-Venezuelan-TPS.mp3'.
-2026-12-18 08:18:57,191 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-17-angrymortgage-We-Need-CASH-Now.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:13 GMT'
+2026-12-18 13:38:14,331 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-16-TheBrancaShow-How-the-Ninth-Circuit-Ran-Out-the-Clock-on-Venezuelan-TPS.mp3'.
+2026-12-18 13:38:14,411 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-17-angrymortgage-We-Need-CASH-Now.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '948cddf5-fae5-11f1-8607-001a7dda7115'
+    'x-ms-client-request-id': '2f249b7b-fb12-11f1-a8c8-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:57,231 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:14,449 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7648556'
     'Content-Type': 'audio/mpeg'
@@ -1435,8 +1435,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C7347775D06"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d801-001e-0082-51f2-8e8921000000'
-    'x-ms-client-request-id': '948cddf5-fae5-11f1-8607-001a7dda7115'
+    'x-ms-request-id': '44c5aaa8-801e-0078-7b1e-8f6b67000000'
+    'x-ms-client-request-id': '2f249b7b-fb12-11f1-a8c8-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1446,18 +1446,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:57,233 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-17-angrymortgage-We-Need-CASH-Now.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:13 GMT'
+2026-12-18 13:38:14,451 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-17-angrymortgage-We-Need-CASH-Now.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '949341ff-fae5-11f1-bb51-001a7dda7115'
+    'x-ms-client-request-id': '2f2ad56c-fb12-11f1-a0d2-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:57,274 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:14,488 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '7648556'
     'Content-Type': 'audio/mpeg'
@@ -1466,8 +1466,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5C7347775D06"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d83a-001e-0082-04f2-8e8921000000'
-    'x-ms-client-request-id': '949341ff-fae5-11f1-bb51-001a7dda7115'
+    'x-ms-request-id': '44c5aacf-801e-0078-1d1e-8f6b67000000'
+    'x-ms-client-request-id': '2f2ad56c-fb12-11f1-a0d2-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1477,81 +1477,158 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:57,275 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-17-angrymortgage-We-Need-CASH-Now.mp3'.
-2026-12-18 08:18:57,333 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-17-TheBrancaShow-They-Marched-for-Jacky-Liang-Now-Comes-the-Self-Defense-Claim.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:14 GMT'
+2026-12-18 13:38:14,490 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-17-angrymortgage-We-Need-CASH-Now.mp3'.
+2026-12-18 13:38:14,739 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-17-TheBrancaShow-They-Marched-for-Jacky-Liang-Now-Comes-the-Self-Defense-Claim.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '94a28f7b-fae5-11f1-bd41-001a7dda7115'
+    'x-ms-client-request-id': '2f56bd11-fb12-11f1-b6a0-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:57,375 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 404
+2026-12-18 13:38:14,785 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
-    'Transfer-Encoding': 'chunked'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d8b8-001e-0082-7cf2-8e8921000000'
-    'x-ms-client-request-id': '94a28f7b-fae5-11f1-bd41-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-error-code': 'BlobNotFound'
-    'Date': 'Fri, 18 Dec 2026 13:18:56 GMT'
-2026-12-18 08:18:57,376 INFO __main__: Uploading 'mp3s/2026-12-17-TheBrancaShow-They-Marched-for-Jacky-Liang-Now-Comes-the-Self-Defense-Claim.mp3'.
-2026-12-18 08:18:57,387 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-17-TheBrancaShow-They-Marched-for-Jacky-Liang-Now-Comes-the-Self-Defense-Claim.mp3'
-Request method: 'PUT'
-Request headers:
     'Content-Length': '15063596'
-    'x-ms-meta-sha256': 'REDACTED'
-    'x-ms-blob-type': 'REDACTED'
-    'x-ms-blob-content-type': 'REDACTED'
-    'x-ms-version': 'REDACTED'
-    'Content-Type': 'application/octet-stream'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '94aac3bb-fae5-11f1-adb6-001a7dda7115'
-    'Authorization': 'REDACTED'
-A body is sent with the request
-2026-12-18 08:18:58,404 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 201
-Response headers:
-    'Content-Length': '0'
+    'Content-Type': 'audio/mpeg'
     'Content-MD5': 'REDACTED'
     'Last-Modified': 'Fri, 18 Dec 2026 13:18:58 GMT'
+    'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5D097989558E"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4d8e4-001e-0082-22f2-8e8921000000'
-    'x-ms-client-request-id': '94aac3bb-fae5-11f1-adb6-001a7dda7115'
+    'x-ms-request-id': '44c5ac00-801e-0078-2f1e-8f6b67000000'
+    'x-ms-client-request-id': '2f56bd11-fb12-11f1-b6a0-001a7dda7115'
     'x-ms-version': 'REDACTED'
-    'x-ms-content-crc64': 'REDACTED'
-    'x-ms-request-server-encrypted': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:57 GMT'
-2026-12-18 08:18:58,407 INFO __main__: Uploaded 'mp3s/2026-12-17-TheBrancaShow-They-Marched-for-Jacky-Liang-Now-Comes-the-Self-Defense-Claim.mp3'.
-2026-12-18 08:18:58,468 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-18-angrymortgage-300K-EXTRA-Men.mp3'
+    'x-ms-meta-sha256': 'REDACTED'
+    'x-ms-creation-time': 'REDACTED'
+    'x-ms-lease-status': 'REDACTED'
+    'x-ms-lease-state': 'REDACTED'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-server-encrypted': 'REDACTED'
+    'x-ms-access-tier': 'REDACTED'
+    'x-ms-access-tier-inferred': 'REDACTED'
+    'Date': 'Fri, 18 Dec 2026 18:38:14 GMT'
+2026-12-18 13:38:14,787 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-17-TheBrancaShow-They-Marched-for-Jacky-Liang-Now-Comes-the-Self-Defense-Claim.mp3'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '954faba7-fae5-11f1-bb7c-001a7dda7115'
+    'x-ms-client-request-id': '2f5e03a8-fb12-11f1-959e-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:58,513 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 404
+2026-12-18 13:38:14,833 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '15063596'
+    'Content-Type': 'audio/mpeg'
+    'Content-MD5': 'REDACTED'
+    'Last-Modified': 'Fri, 18 Dec 2026 13:18:58 GMT'
+    'Accept-Ranges': 'REDACTED'
+    'ETag': '"0x8DF5D097989558E"'
+    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
+    'x-ms-request-id': '44c5ac31-801e-0078-5f1e-8f6b67000000'
+    'x-ms-client-request-id': '2f5e03a8-fb12-11f1-959e-001a7dda7115'
+    'x-ms-version': 'REDACTED'
+    'x-ms-meta-sha256': 'REDACTED'
+    'x-ms-creation-time': 'REDACTED'
+    'x-ms-lease-status': 'REDACTED'
+    'x-ms-lease-state': 'REDACTED'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-server-encrypted': 'REDACTED'
+    'x-ms-access-tier': 'REDACTED'
+    'x-ms-access-tier-inferred': 'REDACTED'
+    'Date': 'Fri, 18 Dec 2026 18:38:14 GMT'
+2026-12-18 13:38:14,835 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-17-TheBrancaShow-They-Marched-for-Jacky-Liang-Now-Comes-the-Self-Defense-Claim.mp3'.
+2026-12-18 13:38:14,950 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-18-angrymortgage-300K-EXTRA-Men.mp3'
+Request method: 'HEAD'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/xml'
+    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '2f76ef4a-fb12-11f1-9235-001a7dda7115'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-12-18 13:38:14,994 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '7999148'
+    'Content-Type': 'audio/mpeg'
+    'Content-MD5': 'REDACTED'
+    'Last-Modified': 'Fri, 18 Dec 2026 13:18:59 GMT'
+    'Accept-Ranges': 'REDACTED'
+    'ETag': '"0x8DF5D0979DBC125"'
+    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
+    'x-ms-request-id': '44c5aca3-801e-0078-4a1e-8f6b67000000'
+    'x-ms-client-request-id': '2f76ef4a-fb12-11f1-9235-001a7dda7115'
+    'x-ms-version': 'REDACTED'
+    'x-ms-meta-sha256': 'REDACTED'
+    'x-ms-creation-time': 'REDACTED'
+    'x-ms-lease-status': 'REDACTED'
+    'x-ms-lease-state': 'REDACTED'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-server-encrypted': 'REDACTED'
+    'x-ms-access-tier': 'REDACTED'
+    'x-ms-access-tier-inferred': 'REDACTED'
+    'Date': 'Fri, 18 Dec 2026 18:38:14 GMT'
+2026-12-18 13:38:14,997 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-18-angrymortgage-300K-EXTRA-Men.mp3'
+Request method: 'HEAD'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/xml'
+    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '2f7e0a77-fb12-11f1-9dcd-001a7dda7115'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-12-18 13:38:15,040 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '7999148'
+    'Content-Type': 'audio/mpeg'
+    'Content-MD5': 'REDACTED'
+    'Last-Modified': 'Fri, 18 Dec 2026 13:18:59 GMT'
+    'Accept-Ranges': 'REDACTED'
+    'ETag': '"0x8DF5D0979DBC125"'
+    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
+    'x-ms-request-id': '44c5acca-801e-0078-6a1e-8f6b67000000'
+    'x-ms-client-request-id': '2f7e0a77-fb12-11f1-9dcd-001a7dda7115'
+    'x-ms-version': 'REDACTED'
+    'x-ms-meta-sha256': 'REDACTED'
+    'x-ms-creation-time': 'REDACTED'
+    'x-ms-lease-status': 'REDACTED'
+    'x-ms-lease-state': 'REDACTED'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-server-encrypted': 'REDACTED'
+    'x-ms-access-tier': 'REDACTED'
+    'x-ms-access-tier-inferred': 'REDACTED'
+    'Date': 'Fri, 18 Dec 2026 18:38:14 GMT'
+2026-12-18 13:38:15,041 INFO __main__: Skipping unchanged upload 'mp3s/2026-12-18-angrymortgage-300K-EXTRA-Men.mp3'.
+2026-12-18 13:38:15,107 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-18-AnnCoulter-Ann-Coulter-on-The-Mark-Simone-Show-710-WOR-December-16-2026.mp3'
+Request method: 'HEAD'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/xml'
+    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '2f8edd18-fb12-11f1-a510-001a7dda7115'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-12-18 13:38:15,147 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 404
 Response headers:
     'Transfer-Encoding': 'chunked'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4de72-001e-0082-3ef2-8e8921000000'
-    'x-ms-client-request-id': '954faba7-fae5-11f1-bb7c-001a7dda7115'
+    'x-ms-request-id': '44c5ad18-801e-0078-2e1e-8f6b67000000'
+    'x-ms-client-request-id': '2f8edd18-fb12-11f1-a510-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-error-code': 'BlobNotFound'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:58,514 INFO __main__: Uploading 'mp3s/2026-12-18-angrymortgage-300K-EXTRA-Men.mp3'.
-2026-12-18 08:18:58,520 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-18-angrymortgage-300K-EXTRA-Men.mp3'
+    'Date': 'Fri, 18 Dec 2026 18:38:14 GMT'
+2026-12-18 13:38:15,149 INFO __main__: Uploading 'mp3s/2026-12-18-AnnCoulter-Ann-Coulter-on-The-Mark-Simone-Show-710-WOR-December-16-2026.mp3'.
+2026-12-18 13:38:15,160 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-18-AnnCoulter-Ann-Coulter-on-The-Mark-Simone-Show-710-WOR-December-16-2026.mp3'
 Request method: 'PUT'
 Request headers:
-    'Content-Length': '7999148'
+    'Content-Length': '11212076'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-blob-type': 'REDACTED'
     'x-ms-blob-content-type': 'REDACTED'
@@ -1560,34 +1637,34 @@ Request headers:
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9557ae17-fae5-11f1-a55e-001a7dda7115'
+    'x-ms-client-request-id': '2f96e034-fb12-11f1-b9f9-001a7dda7115'
     'Authorization': 'REDACTED'
 A body is sent with the request
-2026-12-18 08:18:58,943 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 201
+2026-12-18 13:38:15,877 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 201
 Response headers:
     'Content-Length': '0'
     'Content-MD5': 'REDACTED'
-    'Last-Modified': 'Fri, 18 Dec 2026 13:18:59 GMT'
-    'ETag': '"0x8DF5D0979DBC125"'
+    'Last-Modified': 'Fri, 18 Dec 2026 18:38:16 GMT'
+    'ETag': '"0x8DF5D36146C7FA6"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4deb4-001e-0082-7af2-8e8921000000'
-    'x-ms-client-request-id': '9557ae17-fae5-11f1-a55e-001a7dda7115'
+    'x-ms-request-id': '44c5ad3a-801e-0078-4c1e-8f6b67000000'
+    'x-ms-client-request-id': '2f96e034-fb12-11f1-b9f9-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-content-crc64': 'REDACTED'
     'x-ms-request-server-encrypted': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:58,945 INFO __main__: Uploaded 'mp3s/2026-12-18-angrymortgage-300K-EXTRA-Men.mp3'.
-2026-12-18 08:18:58,950 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/img/podcast_cover.jpg'
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:15,880 INFO __main__: Uploaded 'mp3s/2026-12-18-AnnCoulter-Ann-Coulter-on-The-Mark-Simone-Show-710-WOR-December-16-2026.mp3'.
+2026-12-18 13:38:15,885 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/img/podcast_cover.jpg'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '9599592c-fae5-11f1-9584-001a7dda7115'
+    'x-ms-client-request-id': '30059354-fb12-11f1-9d45-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:58,997 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:15,925 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '542944'
     'Content-Type': 'image/jpeg'
@@ -1596,8 +1673,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5CC25F6DF1EA"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e0e5-001e-0082-71f2-8e8921000000'
-    'x-ms-client-request-id': '9599592c-fae5-11f1-9584-001a7dda7115'
+    'x-ms-request-id': '44c5aff9-801e-0078-341e-8f6b67000000'
+    'x-ms-client-request-id': '30059354-fb12-11f1-9d45-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1607,18 +1684,18 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,000 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/img/podcast_cover.jpg'
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:15,927 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/img/podcast_cover.jpg'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95a0e8e9-fae5-11f1-b385-001a7dda7115'
+    'x-ms-client-request-id': '300c104a-fb12-11f1-8ede-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:59,040 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:15,972 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Content-Length': '542944'
     'Content-Type': 'image/jpeg'
@@ -1627,8 +1704,8 @@ Response headers:
     'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5CC25F6DF1EA"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e11b-001e-0082-22f2-8e8921000000'
-    'x-ms-client-request-id': '95a0e8e9-fae5-11f1-b385-001a7dda7115'
+    'x-ms-request-id': '44c5b02f-801e-0078-651e-8f6b67000000'
+    'x-ms-client-request-id': '300c104a-fb12-11f1-8ede-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1638,121 +1715,29 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,042 INFO __main__: Skipping unchanged upload 'img/podcast_cover.jpg'.
-2026-12-18 08:18:59,066 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/Rumble.xml'
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:15,974 INFO __main__: Skipping unchanged upload 'img/podcast_cover.jpg'.
+2026-12-18 13:38:15,999 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/Rumble.xml'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95aaf48c-fae5-11f1-87fa-001a7dda7115'
+    'x-ms-client-request-id': '3016fb70-fb12-11f1-8479-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:59,105 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:16,048 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
-    'Content-Length': '13703'
-    'Content-Type': 'application/rss+xml'
-    'Content-MD5': 'REDACTED'
-    'Last-Modified': 'Thu, 17 Dec 2026 19:23:50 GMT'
-    'Accept-Ranges': 'REDACTED'
-    'ETag': '"0x8DF5C7347B9A433"'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e18b-001e-0082-06f2-8e8921000000'
-    'x-ms-client-request-id': '95aaf48c-fae5-11f1-87fa-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-meta-sha256': 'REDACTED'
-    'x-ms-creation-time': 'REDACTED'
-    'x-ms-lease-status': 'REDACTED'
-    'x-ms-lease-state': 'REDACTED'
-    'x-ms-blob-type': 'REDACTED'
-    'x-ms-server-encrypted': 'REDACTED'
-    'x-ms-access-tier': 'REDACTED'
-    'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,107 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/Rumble.xml'
-Request method: 'HEAD'
-Request headers:
-    'x-ms-version': 'REDACTED'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95b14730-fae5-11f1-8ead-001a7dda7115'
-    'Authorization': 'REDACTED'
-No body was attached to the request
-2026-12-18 08:18:59,146 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
-Response headers:
-    'Content-Length': '13703'
-    'Content-Type': 'application/rss+xml'
-    'Content-MD5': 'REDACTED'
-    'Last-Modified': 'Thu, 17 Dec 2026 19:23:50 GMT'
-    'Accept-Ranges': 'REDACTED'
-    'ETag': '"0x8DF5C7347B9A433"'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e1ba-001e-0082-2ff2-8e8921000000'
-    'x-ms-client-request-id': '95b14730-fae5-11f1-8ead-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-meta-sha256': 'REDACTED'
-    'x-ms-creation-time': 'REDACTED'
-    'x-ms-lease-status': 'REDACTED'
-    'x-ms-lease-state': 'REDACTED'
-    'x-ms-blob-type': 'REDACTED'
-    'x-ms-server-encrypted': 'REDACTED'
-    'x-ms-access-tier': 'REDACTED'
-    'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,148 INFO __main__: Uploading 'Rumble.xml'.
-2026-12-18 08:18:59,152 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/Rumble.xml'
-Request method: 'PUT'
-Request headers:
     'Content-Length': '11850'
-    'x-ms-meta-sha256': 'REDACTED'
-    'x-ms-blob-type': 'REDACTED'
-    'x-ms-blob-content-type': 'REDACTED'
-    'x-ms-version': 'REDACTED'
-    'Content-Type': 'application/octet-stream'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95b8092b-fae5-11f1-a498-001a7dda7115'
-    'Authorization': 'REDACTED'
-A body is sent with the request
-2026-12-18 08:18:59,200 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 201
-Response headers:
-    'Content-Length': '0'
+    'Content-Type': 'application/rss+xml'
     'Content-MD5': 'REDACTED'
     'Last-Modified': 'Fri, 18 Dec 2026 13:18:59 GMT'
+    'Accept-Ranges': 'REDACTED'
     'ETag': '"0x8DF5D097A02CB80"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e1f0-001e-0082-62f2-8e8921000000'
-    'x-ms-client-request-id': '95b8092b-fae5-11f1-a498-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-content-crc64': 'REDACTED'
-    'x-ms-request-server-encrypted': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,201 INFO __main__: Uploaded 'Rumble.xml'.
-2026-12-18 08:18:59,220 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/ScottAdams.xml'
-Request method: 'HEAD'
-Request headers:
-    'x-ms-version': 'REDACTED'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95c27502-fae5-11f1-9deb-001a7dda7115'
-    'Authorization': 'REDACTED'
-No body was attached to the request
-2026-12-18 08:18:59,265 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
-Response headers:
-    'Content-Length': '11211'
-    'Content-Type': 'application/rss+xml'
-    'Content-MD5': 'REDACTED'
-    'Last-Modified': 'Thu, 17 Dec 2026 19:23:50 GMT'
-    'Accept-Ranges': 'REDACTED'
-    'ETag': '"0x8DF5C7347D41F1D"'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e246-001e-0082-38f2-8e8921000000'
-    'x-ms-client-request-id': '95c27502-fae5-11f1-9deb-001a7dda7115'
+    'x-ms-request-id': '44c5b083-801e-0078-321e-8f6b67000000'
+    'x-ms-client-request-id': '3016fb70-fb12-11f1-8479-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1762,28 +1747,28 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,266 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/ScottAdams.xml'
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:16,051 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/Rumble.xml'
 Request method: 'HEAD'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95c995b9-fae5-11f1-bc3d-001a7dda7115'
+    'x-ms-client-request-id': '301ed7ae-fb12-11f1-9aed-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:59,305 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:16,093 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
-    'Content-Length': '11211'
+    'Content-Length': '11850'
     'Content-Type': 'application/rss+xml'
     'Content-MD5': 'REDACTED'
-    'Last-Modified': 'Thu, 17 Dec 2026 19:23:50 GMT'
+    'Last-Modified': 'Fri, 18 Dec 2026 13:18:59 GMT'
     'Accept-Ranges': 'REDACTED'
-    'ETag': '"0x8DF5C7347D41F1D"'
+    'ETag': '"0x8DF5D097A02CB80"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e272-001e-0082-5ff2-8e8921000000'
-    'x-ms-client-request-id': '95c995b9-fae5-11f1-bc3d-001a7dda7115'
+    'x-ms-request-id': '44c5b0b8-801e-0078-631e-8f6b67000000'
+    'x-ms-client-request-id': '301ed7ae-fb12-11f1-9aed-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-creation-time': 'REDACTED'
@@ -1793,12 +1778,12 @@ Response headers:
     'x-ms-server-encrypted': 'REDACTED'
     'x-ms-access-tier': 'REDACTED'
     'x-ms-access-tier-inferred': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,307 INFO __main__: Uploading 'ScottAdams.xml'.
-2026-12-18 08:18:59,308 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/ScottAdams.xml'
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:16,095 INFO __main__: Uploading 'Rumble.xml'.
+2026-12-18 13:38:16,098 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/Rumble.xml'
 Request method: 'PUT'
 Request headers:
-    'Content-Length': '11214'
+    'Content-Length': '12330'
     'x-ms-meta-sha256': 'REDACTED'
     'x-ms-blob-type': 'REDACTED'
     'x-ms-blob-content-type': 'REDACTED'
@@ -1807,163 +1792,106 @@ Request headers:
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95cfe2ba-fae5-11f1-ba0b-001a7dda7115'
+    'x-ms-client-request-id': '302619a5-fb12-11f1-90c7-001a7dda7115'
     'Authorization': 'REDACTED'
 A body is sent with the request
-2026-12-18 08:18:59,356 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 201
+2026-12-18 13:38:16,139 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 201
 Response headers:
     'Content-Length': '0'
     'Content-MD5': 'REDACTED'
-    'Last-Modified': 'Fri, 18 Dec 2026 13:18:59 GMT'
-    'ETag': '"0x8DF5D097A1AE3E1"'
+    'Last-Modified': 'Fri, 18 Dec 2026 18:38:16 GMT'
+    'ETag': '"0x8DF5D3614949B3B"'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e2ac-001e-0082-15f2-8e8921000000'
-    'x-ms-client-request-id': '95cfe2ba-fae5-11f1-ba0b-001a7dda7115'
+    'x-ms-request-id': '44c5b0e1-801e-0078-091e-8f6b67000000'
+    'x-ms-client-request-id': '302619a5-fb12-11f1-90c7-001a7dda7115'
     'x-ms-version': 'REDACTED'
     'x-ms-content-crc64': 'REDACTED'
     'x-ms-request-server-encrypted': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,357 INFO __main__: Uploaded 'ScottAdams.xml'.
-2026-12-18 08:18:59,360 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s?restype=REDACTED&comp=REDACTED&prefix=REDACTED'
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:16,140 INFO __main__: Uploaded 'Rumble.xml'.
+2026-12-18 13:38:16,163 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/ScottAdams.xml'
+Request method: 'HEAD'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/xml'
+    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '303001fd-fb12-11f1-b619-001a7dda7115'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-12-18 13:38:16,206 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '11214'
+    'Content-Type': 'application/rss+xml'
+    'Content-MD5': 'REDACTED'
+    'Last-Modified': 'Fri, 18 Dec 2026 13:18:59 GMT'
+    'Accept-Ranges': 'REDACTED'
+    'ETag': '"0x8DF5D097A1AE3E1"'
+    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
+    'x-ms-request-id': '44c5b11d-801e-0078-3f1e-8f6b67000000'
+    'x-ms-client-request-id': '303001fd-fb12-11f1-b619-001a7dda7115'
+    'x-ms-version': 'REDACTED'
+    'x-ms-meta-sha256': 'REDACTED'
+    'x-ms-creation-time': 'REDACTED'
+    'x-ms-lease-status': 'REDACTED'
+    'x-ms-lease-state': 'REDACTED'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-server-encrypted': 'REDACTED'
+    'x-ms-access-tier': 'REDACTED'
+    'x-ms-access-tier-inferred': 'REDACTED'
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:16,208 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/ScottAdams.xml'
+Request method: 'HEAD'
+Request headers:
+    'x-ms-version': 'REDACTED'
+    'Accept': 'application/xml'
+    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
+    'x-ms-date': 'REDACTED'
+    'x-ms-client-request-id': '3036e4da-fb12-11f1-9e78-001a7dda7115'
+    'Authorization': 'REDACTED'
+No body was attached to the request
+2026-12-18 13:38:16,251 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+Response headers:
+    'Content-Length': '11214'
+    'Content-Type': 'application/rss+xml'
+    'Content-MD5': 'REDACTED'
+    'Last-Modified': 'Fri, 18 Dec 2026 13:18:59 GMT'
+    'Accept-Ranges': 'REDACTED'
+    'ETag': '"0x8DF5D097A1AE3E1"'
+    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
+    'x-ms-request-id': '44c5b146-801e-0078-661e-8f6b67000000'
+    'x-ms-client-request-id': '3036e4da-fb12-11f1-9e78-001a7dda7115'
+    'x-ms-version': 'REDACTED'
+    'x-ms-meta-sha256': 'REDACTED'
+    'x-ms-creation-time': 'REDACTED'
+    'x-ms-lease-status': 'REDACTED'
+    'x-ms-lease-state': 'REDACTED'
+    'x-ms-blob-type': 'REDACTED'
+    'x-ms-server-encrypted': 'REDACTED'
+    'x-ms-access-tier': 'REDACTED'
+    'x-ms-access-tier-inferred': 'REDACTED'
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:16,253 INFO __main__: Skipping unchanged upload 'ScottAdams.xml'.
+2026-12-18 13:38:16,256 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s?restype=REDACTED&comp=REDACTED&prefix=REDACTED'
 Request method: 'GET'
 Request headers:
     'x-ms-version': 'REDACTED'
     'Accept': 'application/xml'
     'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
     'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95d7ce6c-fae5-11f1-99a2-001a7dda7115'
+    'x-ms-client-request-id': '303e1f25-fb12-11f1-a38f-001a7dda7115'
     'Authorization': 'REDACTED'
 No body was attached to the request
-2026-12-18 08:18:59,437 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
+2026-12-18 13:38:16,324 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 200
 Response headers:
     'Transfer-Encoding': 'chunked'
     'Content-Type': 'application/xml'
     'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e30a-001e-0082-6bf2-8e8921000000'
-    'x-ms-client-request-id': '95d7ce6c-fae5-11f1-99a2-001a7dda7115'
+    'x-ms-request-id': '44c5b172-801e-0078-0d1e-8f6b67000000'
+    'x-ms-client-request-id': '303e1f25-fb12-11f1-a38f-001a7dda7115'
     'x-ms-version': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:58 GMT'
-2026-12-18 08:18:59,454 INFO __main__: Deleting stale MP3 blob 'mp3s/2026-12-10-AnnCoulter-Ann-Coulter-on-The-Mark-Simone-Show-710-WOR-December-9-2026.mp3'.
-2026-12-18 08:18:59,456 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-10-AnnCoulter-Ann-Coulter-on-The-Mark-Simone-Show-710-WOR-December-9-2026.mp3'
-Request method: 'DELETE'
-Request headers:
-    'x-ms-version': 'REDACTED'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95e6702c-fae5-11f1-876a-001a7dda7115'
-    'Authorization': 'REDACTED'
-No body was attached to the request
-2026-12-18 08:18:59,501 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 202
-Response headers:
-    'Content-Length': '0'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e3b6-001e-0082-0af2-8e8921000000'
-    'x-ms-client-request-id': '95e6702c-fae5-11f1-876a-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-delete-type-permanent': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:59 GMT'
-2026-12-18 08:18:59,501 INFO __main__: Deleting stale MP3 blob 'mp3s/2026-12-10-AnnCoulter-UNSAFE-with-Ann-Coulter-Top-Stories-You-May-Have-Missed.mp3'.
-2026-12-18 08:18:59,504 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-10-AnnCoulter-UNSAFE-with-Ann-Coulter-Top-Stories-You-May-Have-Missed.mp3'
-Request method: 'DELETE'
-Request headers:
-    'x-ms-version': 'REDACTED'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95edd990-fae5-11f1-81fb-001a7dda7115'
-    'Authorization': 'REDACTED'
-No body was attached to the request
-2026-12-18 08:18:59,549 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 202
-Response headers:
-    'Content-Length': '0'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e405-001e-0082-56f2-8e8921000000'
-    'x-ms-client-request-id': '95edd990-fae5-11f1-81fb-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-delete-type-permanent': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:59 GMT'
-2026-12-18 08:18:59,550 INFO __main__: Deleting stale MP3 blob 'mp3s/2026-12-10-TheBrancaShow-Kangaroo-Courts-on-Campus-What-Title-IX-Did-to-Due-Process.mp3'.
-2026-12-18 08:18:59,553 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-10-TheBrancaShow-Kangaroo-Courts-on-Campus-What-Title-IX-Did-to-Due-Process.mp3'
-Request method: 'DELETE'
-Request headers:
-    'x-ms-version': 'REDACTED'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95f5472c-fae5-11f1-a9ce-001a7dda7115'
-    'Authorization': 'REDACTED'
-No body was attached to the request
-2026-12-18 08:18:59,595 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 202
-Response headers:
-    'Content-Length': '0'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e435-001e-0082-03f2-8e8921000000'
-    'x-ms-client-request-id': '95f5472c-fae5-11f1-a9ce-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-delete-type-permanent': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:59 GMT'
-2026-12-18 08:18:59,596 INFO __main__: Deleting stale MP3 blob 'mp3s/2026-12-10-TheBrancaShow-Sotomayor-s-Stopwatch-Dissent-Law-or-Feelings.mp3'.
-2026-12-18 08:18:59,599 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-10-TheBrancaShow-Sotomayor-s-Stopwatch-Dissent-Law-or-Feelings.mp3'
-Request method: 'DELETE'
-Request headers:
-    'x-ms-version': 'REDACTED'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '95fc5c9f-fae5-11f1-a4bb-001a7dda7115'
-    'Authorization': 'REDACTED'
-No body was attached to the request
-2026-12-18 08:18:59,642 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 202
-Response headers:
-    'Content-Length': '0'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e467-001e-0082-33f2-8e8921000000'
-    'x-ms-client-request-id': '95fc5c9f-fae5-11f1-a4bb-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-delete-type-permanent': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:59 GMT'
-2026-12-18 08:18:59,643 INFO __main__: Deleting stale MP3 blob 'mp3s/2026-12-10-angrymortgage-Tiny-Condos-Massive-Fees.mp3'.
-2026-12-18 08:18:59,646 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-10-angrymortgage-Tiny-Condos-Massive-Fees.mp3'
-Request method: 'DELETE'
-Request headers:
-    'x-ms-version': 'REDACTED'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '96036cab-fae5-11f1-845b-001a7dda7115'
-    'Authorization': 'REDACTED'
-No body was attached to the request
-2026-12-18 08:18:59,688 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 202
-Response headers:
-    'Content-Length': '0'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e4ab-001e-0082-70f2-8e8921000000'
-    'x-ms-client-request-id': '96036cab-fae5-11f1-845b-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-delete-type-permanent': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:59 GMT'
-2026-12-18 08:18:59,689 INFO __main__: Deleting stale MP3 blob 'mp3s/2026-12-10-nickjfuentes-Joe-Kent-s-Wife-Hit-With-an-ENERGY-WEAPON.mp3'.
-2026-12-18 08:18:59,692 INFO azure.core.pipeline.policies.http_logging_policy: Request URL: 'https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/mp3s/2026-12-10-nickjfuentes-Joe-Kent-s-Wife-Hit-With-an-ENERGY-WEAPON.mp3'
-Request method: 'DELETE'
-Request headers:
-    'x-ms-version': 'REDACTED'
-    'Accept': 'application/xml'
-    'User-Agent': 'azsdk-python-storage-blob/12.31.0 Python/3.14.7 (Windows-10-10.0.19045-SP0)'
-    'x-ms-date': 'REDACTED'
-    'x-ms-client-request-id': '960a8417-fae5-11f1-97fc-001a7dda7115'
-    'Authorization': 'REDACTED'
-No body was attached to the request
-2026-12-18 08:18:59,818 INFO azure.core.pipeline.policies.http_logging_policy: Response status: 202
-Response headers:
-    'Content-Length': '0'
-    'Server': 'Windows-Azure-Blob/1.0 Microsoft-HTTPAPI/2.0'
-    'x-ms-request-id': '18b4e4ed-001e-0082-2ff2-8e8921000000'
-    'x-ms-client-request-id': '960a8417-fae5-11f1-97fc-001a7dda7115'
-    'x-ms-version': 'REDACTED'
-    'x-ms-delete-type-permanent': 'REDACTED'
-    'Date': 'Fri, 18 Dec 2026 13:18:59 GMT'
-2026-12-18 08:18:59,819 INFO __main__: Deleted 6 stale MP3 blob(s).
-2026-12-18 08:18:59,820 INFO __main__: Rumble feed URL: https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/Rumble.xml
-2026-12-18 08:18:59,821 INFO __main__: Scott Adams feed URL: https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/ScottAdams.xml
-===== Run ended 2026-12-18T08:18:59-05:00 =====
+    'Date': 'Fri, 18 Dec 2026 18:38:15 GMT'
+2026-12-18 13:38:16,342 INFO __main__: Deleted 0 stale MP3 blob(s).
+2026-12-18 13:38:16,343 INFO __main__: Rumble feed URL: https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/Rumble.xml
+2026-12-18 13:38:16,344 INFO __main__: Scott Adams feed URL: https://podcasttrimmeraf20240207.blob.core.windows.net/podcastmp3s/ScottAdams.xml
+===== Run ended 2026-12-18T13:38:16-05:00 =====
